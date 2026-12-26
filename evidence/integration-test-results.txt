@@ -1,0 +1,35 @@
+test_analysis_never_authorizes_release (__main__.MediaTests.test_analysis_never_authorizes_release) ... ok
+test_aspect (__main__.MediaTests.test_aspect) ... ok
+test_audio_decode_and_pcm (__main__.MediaTests.test_audio_decode_and_pcm) ... ok
+test_audio_presence (__main__.MediaTests.test_audio_presence) ... ok
+test_av_duration_distinct_from_sync (__main__.MediaTests.test_av_duration_distinct_from_sync) ... ok
+test_black_frame_detection (__main__.MediaTests.test_black_frame_detection) ... ok
+test_cadence (__main__.MediaTests.test_cadence) ... ok
+test_codec (__main__.MediaTests.test_codec) ... ok
+test_container (__main__.MediaTests.test_container) ... ok
+test_duplicate_triage (__main__.MediaTests.test_duplicate_triage) ... ok
+test_duration_measure (__main__.MediaTests.test_duration_measure) ... ok
+test_file_size (__main__.MediaTests.test_file_size) ... ok
+test_fps (__main__.MediaTests.test_fps) ... ok
+test_frame_count (__main__.MediaTests.test_frame_count) ... ok
+test_hash_identity (__main__.MediaTests.test_hash_identity) ... ok
+test_height (__main__.MediaTests.test_height) ... ok
+test_intentional_black (__main__.MediaTests.test_intentional_black) ... ok
+test_monotonic (__main__.MediaTests.test_monotonic) ... ok
+test_pixel_format (__main__.MediaTests.test_pixel_format) ... ok
+test_static_hold_triage (__main__.MediaTests.test_static_hold_triage) ... ok
+test_stream_count (__main__.MediaTests.test_stream_count) ... ok
+test_width (__main__.MediaTests.test_width) ... ok
+test_case_counts (__main__.RuleTests.test_case_counts) ... ok
+test_exact_artifact_hash (__main__.RuleTests.test_exact_artifact_hash) ... ok
+test_fixture_routing (__main__.RuleTests.test_fixture_routing) ... ok
+test_missing_and_duplicate_evidence_hold (__main__.RuleTests.test_missing_and_duplicate_evidence_hold) ... ok
+test_missing_review (__main__.RuleTests.test_missing_review) ... ok
+test_na_explicit (__main__.RuleTests.test_na_explicit) ... ok
+test_stale_receipt (__main__.RuleTests.test_stale_receipt) ... ok
+test_wrong_types_nonfinite (__main__.RuleTests.test_wrong_types_nonfinite) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 6.332s
+
+OK

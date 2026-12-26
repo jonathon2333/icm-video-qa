@@ -1,0 +1,10 @@
+{
+  "execution_scope": "1000 synthetic rule-routing/decision cases; not 1000 observed video defects nor human approvals",
+  "case_count": 1000,
+  "matched": 1000,
+  "distribution": {
+    "PASS": 400,
+    "FAIL": 200,
+    "HOLD": 400
+  }
+}

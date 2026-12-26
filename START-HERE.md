@@ -1,0 +1,13 @@
+# START HERE — version 1.0.0
+
+**Purpose:** independently decide whether an exact video is ready for human review/release, identify defects with timestamps, and make fixes durable without loading unrelated project history.
+
+1. Read `context/CONTEXT.md` and `skill/icm-video-qa/SKILL.md`.
+2. Create a private, separate run directory. Pin approved creative brief, exact source and target artifact SHA-256, intended destination, copy ledger, script/cues, delivery profile, rights and owner. Do not add originals, reviewer data or customer information to this repository.
+3. Follow `stages/01-intake/CONTEXT.md` through `07-release/CONTEXT.md` in order. Each stage has a single job and explicit handoff. Stop on HOLD rather than manufacture evidence.
+4. Use the relevant controls from `matrix/controls.psv`; the matrix's 1,000 cases are regression scenarios, not a mandate to review 1,000 rows per render. The 200 applicable control verdicts are the release ledger.
+5. Measure the actual final export, then inspect full-resolution frames and normal playback, including source-to-render correspondence, critical text, transitions and real audio. A successful encode or a fixture pass is not visual acceptance.
+6. Keep previous accepted media immutable. Make a bounded proof, fix the first failure, replay known-good and known-bad cases, then QA the new complete output. Log changes in a project-local copy of `memory/feedback-template.md`.
+7. Report PASS, FAIL, HOLD or reviewed NA distinctly, separate actual mechanical evidence from human judgement, and carry the exact approval gate. Verify each destination separately only if the owner authorized publication.
+
+No model access or agent framework is required. This skill can be read by one human or one AI operator. The public repository contains synthetic fixtures and generic instructions only.

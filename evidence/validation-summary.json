@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "synthetic_decision_cases": 1000,
+  "synthetic_cases_matching_expected": 1000,
+  "decision_distribution": {
+    "PASS": 400,
+    "FAIL": 200,
+    "HOLD": 400
+  },
+  "actual_mechanical_fixture_and_guard_tests": 30,
+  "fixture_integration_tests": 22,
+  "pure_guard_tests": 8,
+  "skipped": 0,
+  "clean_folder_replay": "30/30 tests and deterministic generated CSV/JSONL parity verified; isolated copy, not independent human review",
+  "python": "3.12.16",
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "coverage_limit": "No real user footage, no actual human/rights review, no public platform test. Actual production release remains HOLD until current artifact evidence and separate approval."
+}

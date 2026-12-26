@@ -1,0 +1,7012 @@
+{
+  "execution_scope": "1000 synthetic rule-routing/decision cases; not 1000 observed video defects nor human approvals",
+  "case_count": 1000,
+  "matched": 1000,
+  "distribution": {
+    "PASS": 400,
+    "FAIL": 200,
+    "HOLD": 400
+  },
+  "cases": [
+    {
+      "case_id": "INTAKE-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "INTAKE-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "INTAKE-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "INTAKE-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "INTAKE-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "INTAKE-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "INTAKE-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "INTAKE-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "INTAKE-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "INTAKE-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "INTAKE-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "INTAKE-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "SPECIFICATION-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "SPECIFICATION-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "SPECIFICATION-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "SPECIFICATION-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "SPECIFICATION-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "SPECIFICATION-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "SPECIFICATION-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "SPECIFICATION-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "SPECIFICATION-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "SPECIFICATION-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "SPECIFICATION-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "SPECIFICATION-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TIMING-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TIMING-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TIMING-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TIMING-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TIMING-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TIMING-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TIMING-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TIMING-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TIMING-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TIMING-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TIMING-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TIMING-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COMPOSITION-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COMPOSITION-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COMPOSITION-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COMPOSITION-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COMPOSITION-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COMPOSITION-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COMPOSITION-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COMPOSITION-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COMPOSITION-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COMPOSITION-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COMPOSITION-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COMPOSITION-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TEXT-ACCURACY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "READABILITY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "READABILITY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "READABILITY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "READABILITY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "READABILITY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "READABILITY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "READABILITY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "READABILITY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "READABILITY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "READABILITY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "READABILITY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "READABILITY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRACKING-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRACKING-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRACKING-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRACKING-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRACKING-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRACKING-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRACKING-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRACKING-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRACKING-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRACKING-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRACKING-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRACKING-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "OCCLUSION-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "OCCLUSION-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "OCCLUSION-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "OCCLUSION-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "OCCLUSION-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "OCCLUSION-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "OCCLUSION-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "OCCLUSION-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "OCCLUSION-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "OCCLUSION-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "OCCLUSION-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "OCCLUSION-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRANSITIONS-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRANSITIONS-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRANSITIONS-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRANSITIONS-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRANSITIONS-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRANSITIONS-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRANSITIONS-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRANSITIONS-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "TRANSITIONS-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "TRANSITIONS-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "TRANSITIONS-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "TRANSITIONS-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "CONTINUITY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "CONTINUITY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "CONTINUITY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "CONTINUITY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "CONTINUITY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "CONTINUITY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "CONTINUITY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "CONTINUITY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "CONTINUITY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "CONTINUITY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "CONTINUITY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "CONTINUITY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COLOR-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COLOR-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COLOR-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COLOR-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COLOR-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COLOR-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COLOR-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COLOR-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "COLOR-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "COLOR-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "COLOR-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "COLOR-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "ACCESSIBILITY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "ACCESSIBILITY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "ACCESSIBILITY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "ACCESSIBILITY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "ACCESSIBILITY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "ACCESSIBILITY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "ACCESSIBILITY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "ACCESSIBILITY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "ACCESSIBILITY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "ACCESSIBILITY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "ACCESSIBILITY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "ACCESSIBILITY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AUDIO-QUALITY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AV-SYNC-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AV-SYNC-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AV-SYNC-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AV-SYNC-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AV-SYNC-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AV-SYNC-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AV-SYNC-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AV-SYNC-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "AV-SYNC-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "AV-SYNC-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "AV-SYNC-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "AV-SYNC-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "FACTUALITY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "FACTUALITY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "FACTUALITY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "FACTUALITY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "FACTUALITY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "FACTUALITY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "FACTUALITY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "FACTUALITY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "FACTUALITY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "FACTUALITY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "FACTUALITY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "FACTUALITY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "RIGHTS-PRIVACY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "EXPORT-DEVICE-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DISTRIBUTION-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DISTRIBUTION-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DISTRIBUTION-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DISTRIBUTION-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DISTRIBUTION-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DISTRIBUTION-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DISTRIBUTION-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DISTRIBUTION-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DISTRIBUTION-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DISTRIBUTION-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DISTRIBUTION-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DISTRIBUTION-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DURABILITY-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DURABILITY-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DURABILITY-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DURABILITY-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DURABILITY-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DURABILITY-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DURABILITY-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DURABILITY-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "DURABILITY-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "DURABILITY-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "DURABILITY-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "DURABILITY-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "REGRESSION-01-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-01-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-01-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-01-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-01-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "REGRESSION-02-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-02-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-02-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-02-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-02-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "REGRESSION-03-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-03-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-03-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-03-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-03-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "REGRESSION-04-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-04-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-04-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-04-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-04-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "REGRESSION-05-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-05-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-05-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-05-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-05-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "REGRESSION-06-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-06-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-06-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-06-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-06-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "REGRESSION-07-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-07-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-07-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-07-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-07-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "REGRESSION-08-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-08-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-08-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-08-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-08-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    },
+    {
+      "case_id": "REGRESSION-09-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-09-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-09-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-09-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-09-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "unresolved conflict or absent conflict status"
+    },
+    {
+      "case_id": "REGRESSION-10-NOMINAL",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-10-DEFECT",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-10-BOUNDARY",
+      "actual": "PASS",
+      "expected": "PASS",
+      "matched": true,
+      "reason": "observed criterion"
+    },
+    {
+      "case_id": "REGRESSION-10-MISSING",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "receipt not verified"
+    },
+    {
+      "case_id": "REGRESSION-10-CONFLICT",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "matched": true,
+      "reason": "evidence belongs to a different artifact"
+    }
+  ]
+}

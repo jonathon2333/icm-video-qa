@@ -1,2 +1,43 @@
-# icm-video-qa
-Reusable ICM video quality assurance: 200 controls, 1,000 synthetic decision cases, runnable checks and evidence-based review.
+# ICM Video QA — 1,000-case quality matrix
+
+A reusable, local-first quality-assurance skill for authored and AI-assisted video, motion graphics, animated presenters, screen replacements, captions, training videos, reels, and deliverables. The goal is **evidence before acceptance**, not a high score that hides a critical defect.
+
+## What's included
+
+- **200 distinct controls in 20 QA domains, 1,000 evidence scenarios**: nominal, observed defect, exact boundary/alternate corroborated pass, missing evidence, conflicting/stale evidence.
+- The actual [matrix spreadsheet](matrix/matrix.csv), [machine-readable cases](matrix/cases.jsonl), and [source control definitions](matrix/controls.psv).
+- One portable skill ([SKILL.md](skill/icm-video-qa/SKILL.md)) and a seven-stage ICM-style routing workflow ([START HERE](START-HERE.md)).
+- A standard-library Python decision engine and a local FFmpeg/ffprobe mechanical media checker. No AI API, account, cloud upload, credentials or model required.
+- Physical board tracking, temporal identity, correct typography, readable holds, visual composition, audio health and sync, accessibility, claims, license/privacy, publication verification, version recovery, and regression tests. Each control includes a metric, criterion, evidence method, defect example and concrete repair.
+- Actual checked-in [synthetic decision-run results](evidence/synthetic-decision-results.json) and [integration test log](evidence/integration-test-results.txt).
+
+**Evidence boundary:** the 1,000 rows are independently executable synthetic decision/routing scenarios, derived from 200 substantive controls. They are not 1,000 real defects detected in live videos. Fixture tests exercise the evidence gate and selected mechanical measurements on tiny generated test videos. Human, factual, rights, occlusion, physical tracking, perceived quality and release checks still need actual evidence and review. No live publishing, automatic external actions, OCR/ASR accuracy claims, production certification or accessibility certification.
+
+## Quick start
+
+Install Python 3.10+ and FFmpeg/ffprobe for actual media measurements. The matrix decision self-test itself needs only Python.
+
+```sh
+python scripts/qa_matrix.py build
+python scripts/qa_matrix.py selftest
+python tests/test_qa.py
+```
+
+For a real video, make an **approved delivery profile** from [examples/delivery-profile.json](examples/delivery-profile.json), edit the exact dimensions, rational frame rate, duration, expected frame count, audio and black/hold spans. Remove settings that are not known instead of guessing. Keep sensitive source files outside this repository.
+
+```sh
+python scripts/probe_media.py path/to/review.mp4 my-profile.json my-new-review-dir
+python scripts/qa_matrix.py review path/to/review.mp4 my-new-review-dir/observations.json --profile my-profile.json --out my-new-review-dir/review.json
+```
+
+The second command normally returns exit **2 = HOLD** because most controls require a human or hybrid reviewer. This is expected and deliberate. The probe reports measurements, not publishing authority. Run only the applicable stages of the skill; record reviewed non-applicability with a reason, reviewer and evidence. A release ledger requires exact current-artifact receipts; no average score can hide a critical fail. Exit 0 means **ready for human approval**, never authorized to publish.
+
+## ICM organization
+
+This project is an original implementation inspired by Jake Van Clief's [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology): small stage files give the next operator exactly the context and input/output contracts it needs. Reopen START-HERE, the current artifact manifest, the relevant subset of the matrix and the newest feedback; do not load all 1,000 rows for one localized check.
+
+The seven stages separate intake, planning, measurements, human review, bounded repair, regression and release. The [evidence schema](skill/icm-video-qa/references/evidence-contract.md) specifies what to record and when to HOLD. [Physical tracking and visual QA](skill/icm-video-qa/references/visual-tracking.md) covers the screen replacement failure mode; [audio, accessibility and delivery](skill/icm-video-qa/references/audio-access-delivery.md) covers domain-specific measurement and device review.
+
+## Reuse and contribution
+
+The project is MIT-licensed. Use the thresholds as a **starting profile**, not universal laws or platform certification. Pin the actual destination requirements, source files and exact revision. Changes to a check should include a known failure, known good case and a held-out case, with before/after evidence and a safe rollback. Do not submit private footage, confidential output, credentials or customer data as bug reports or fixtures.

@@ -1,0 +1,2 @@
+# Working in this repository
+Start with START-HERE.md and relevant stage. Do not load private footage or data into the repo. Authoritative control definitions: matrix/controls.psv. Regenerate CSV/JSONL and run Python tests after changes. Do not claim synthetic fixtures tested a real project, and do not write publication actions. Keep explicit evidence scope, source hashes, HOLD gates and the latest reviewer feedback. 

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.wav
+*.mkv
+*.m4a
+*.avi
+*.env
+.env
+.runs/
+runs/
+private/
+*.zip
