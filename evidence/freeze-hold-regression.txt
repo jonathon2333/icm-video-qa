@@ -1,0 +1,18 @@
+Exact baseline 862b13786f983cb69829ab6df6892608992641eb: 60 tests pass; baseline receipt inventory 55 files verified.
+Candidate: ..........................................................................
+----------------------------------------------------------------------
+Ran 74 tests in 5.655s
+
+OK
+
+Matrix recheck: {
+  "execution_scope": "1000 synthetic rule-routing/decision cases; not 1000 observed video defects nor human approvals",
+  "case_count": 1000,
+  "matched": 1000,
+  "distribution": {
+    "PASS": 400,
+    "FAIL": 200,
+    "HOLD": 400
+  }
+}
+

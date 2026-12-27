@@ -1,6 +1,7 @@
 {
-  "version": "1.4.0",
-  "scope": "public generic QA skill, anonymized real-media notes, no real user project assets",
+  "version": "1.5.0",
+  "scope": "private generic candidate awaiting explicit approval; no private media or production deployment",
+  "parent_commit": "862b13786f983cb69829ab6df6892608992641eb",
   "files": {
     ".gitignore": {
       "sha256": "a2d7ce984739e9f1955227846550ea75f7820a0b3ed417b376ac0cc0ca795076",
@@ -10,25 +11,57 @@
       "sha256": "0b9a44bc120fc25e363a7e6e8acec7b505373446b598dfd939109f19fdcdbb71",
       "bytes": 422
     },
+    "CHANGELOG.md": {
+      "sha256": "c997175cfb85e2b39b334c9c7a50647015d2600e868f3c4aac6c77badf12c015",
+      "bytes": 2108
+    },
     "LICENSE": {
       "sha256": "175f886659404cf8f15bec647096b6329ee733cc416b115b68f4563df5ca4860",
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "cbdfdc58e2ca279dfc3a846ce65cb4ba6afae03574f8eb7aa474d86ee716cc64",
-      "bytes": 7997
+      "sha256": "32699a24d4b87b3b27bb1dbfc90cccc218dd4e8b7a2f58fa5a4450129d7ffd8f",
+      "bytes": 8450
     },
     "START-HERE.md": {
-      "sha256": "e3e6ea5a084c0842eb285ce4ab6f926bd4dd5832b660fac45a5376ea84ce5a10",
-      "bytes": 2825
+      "sha256": "0626f75aea4dbdfa37befa5d3269f05a3f14e55e2d75009d969f64cb1a0d2608",
+      "bytes": 2843
     },
     "context/CONTEXT.md": {
       "sha256": "3d6f9da0ad15a41b5909d05ae9054e52f85aaf2973f6373b293ba562c698afbf",
       "bytes": 1405
     },
+    "docs/CONNECTIONS.md": {
+      "sha256": "90e0161a2a65e4cf4206dfb57b138876e33da4090533131ae6ff87400ef72e58",
+      "bytes": 4684
+    },
+    "evidence/detector-pilot-notes.md": {
+      "sha256": "381236a45ec26b4e6f2a8395d1c3b21c882a4aafe68873bb6507e1d9b198c561",
+      "bytes": 4641
+    },
+    "evidence/freeze-hold-benchmark-results.json": {
+      "sha256": "cd0a87a682f2092d319d7f69038e53ea7592d5e565a07b5756b682c5283a4360",
+      "bytes": 6624
+    },
+    "evidence/freeze-hold-benchmark.md": {
+      "sha256": "549732471f4b70c17dee7d69cf756cd62291852e835fd7cc39832c155aa79ce6",
+      "bytes": 3229
+    },
+    "evidence/freeze-hold-regression.txt": {
+      "sha256": "fd6619682d2527a353049dc40a55ec9bb321b3fd7b76359eef0d7babd4808601",
+      "bytes": 559
+    },
     "evidence/integration-test-results.txt": {
       "sha256": "1068d22eb00f27f1ebceabcf2cb193e48bd08f094e78abf562cd85a743121028",
       "bytes": 2183
+    },
+    "evidence/real-media-validation-notes.md": {
+      "sha256": "7f1826118d1087ca3b2ec67008083748622e75c566593126f19d6c52f743073e",
+      "bytes": 2986
+    },
+    "evidence/seeded-live-action-demo-notes.md": {
+      "sha256": "bd579c8b8e3a601ebc6d335ea7ed4242273e25e4c9081d0b70133d37eb695119",
+      "bytes": 4819
     },
     "evidence/selftest-summary.json": {
       "sha256": "988af16213e233a7479dbd574c8bb49adfe779bd60cd32234c66c72cde0aa578",
@@ -42,9 +75,25 @@
       "sha256": "7e086aa5349fcfff55caebeb0308028f7eb2c4a59f8518748d6c0b0e0794e427",
       "bytes": 766
     },
+    "evidence/visual-regression-pilot-notes.md": {
+      "sha256": "fb7bea7f2c9cd9188f243824043d6ce3dfa10d2a88a59052b769c0e60304486b",
+      "bytes": 4373
+    },
     "examples/delivery-profile.json": {
       "sha256": "c75e59bffbb50f89e71aa26fcf62e029b7140cc962edeae037b72bca433a25af",
       "bytes": 671
+    },
+    "examples/freeze-hold-plan.json": {
+      "sha256": "f1543de5f518e9ced63c703cf6965b2bdbbcf7128eb52ba6ce87a2b421b1ac6f",
+      "bytes": 230
+    },
+    "examples/independent-demo-walk.md": {
+      "sha256": "c995d708e07b01dab4672cdf65375ae3cbc2f3b35690c68e3f4d51292e373491",
+      "bytes": 3820
+    },
+    "examples/visual-regression-plans.md": {
+      "sha256": "cabd4b56c88665989f55f1f49142017a661bea79c0a0788ee7f3acee177c8b3d",
+      "bytes": 1582
     },
     "fixtures/README.md": {
       "sha256": "748bcfb72681ff52b146e71e33b483d71922b74c2c151a7edbca144dab98ed70",
@@ -70,6 +119,26 @@
       "sha256": "c40129346877b54af273c9b767141b13be646e80f2e2dc87c1ff959f8ee5c55c",
       "bytes": 826
     },
+    "scripts/demo_freeze_holds.py": {
+      "sha256": "8e82536192d6b52d08c1df1393da715664ade9fbe7224783a9de0118594453d8",
+      "bytes": 3926
+    },
+    "scripts/demo_seeded_quality.py": {
+      "sha256": "0da0d2f491a4144a6ba574d58570f32adb04f6d6aa3858e62325c33132751525",
+      "bytes": 8027
+    },
+    "scripts/detectors.py": {
+      "sha256": "bc5a50c3234fb79c5c5ceb3e4ee410047bda973621ffec37a2960c6660bccb90",
+      "bytes": 12667
+    },
+    "scripts/freeze_review.py": {
+      "sha256": "414a213118de6a92eb24f4df6de45365697a0853ec2e069ed160ac92117f6d29",
+      "bytes": 4619
+    },
+    "scripts/pacing_triage.py": {
+      "sha256": "51a93568029b71d9cdc5bc6992f96b0d2e4304bd31b98a0bf3d34590e1d8f9ee",
+      "bytes": 3446
+    },
     "scripts/probe_media.py": {
       "sha256": "65b7cccd0c241168101c78f0ab8a6679d6701f52f9fd899d790672158ec6f4cc",
       "bytes": 12353
@@ -77,6 +146,30 @@
     "scripts/qa_matrix.py": {
       "sha256": "c1ca1a6c7b6185e430275e63e89bb0e31961ca6e525604f229e4468eaabf6272",
       "bytes": 12128
+    },
+    "scripts/regression_report.py": {
+      "sha256": "04a0cb39b7cd59fa5c85150be5ed0fa7cc8ec7cf460d52584d6d0e4641555191",
+      "bytes": 3727
+    },
+    "scripts/visual_continuity.py": {
+      "sha256": "d2532df9ebcf903ae3980f3cdb5a23257dac04b75a55a6b02af93b1141ffe59a",
+      "bytes": 6321
+    },
+    "skill/icm-board-caption-qa/SKILL.md": {
+      "sha256": "6bbe55a0807e345392c7bc55d1dba2a46afad184de71a6f2e72a6a4ec1a91bc0",
+      "bytes": 1206
+    },
+    "skill/icm-correction-regression-qa/SKILL.md": {
+      "sha256": "3c22b19d4629b1d6f80ce1b728c87d8868f5b64fed804556ad1d3bfd9cff303c",
+      "bytes": 1650
+    },
+    "skill/icm-narration-qa/SKILL.md": {
+      "sha256": "c112e8e3274c0f385eeb2962e875a329ad27b2f3e6e6a6aab5db299ebb6a3c25",
+      "bytes": 1299
+    },
+    "skill/icm-scene-pacing-qa/SKILL.md": {
+      "sha256": "345063447c59af9f679b41dc336501e678fb1ce85c291ef5949b9df578ea2cc3",
+      "bytes": 1752
     },
     "skill/icm-video-qa/SKILL.md": {
       "sha256": "cac1595f3dc75a297dedbd2f466976f00db01cb84d55cc3b4e89b111f338a705",
@@ -90,9 +183,21 @@
       "sha256": "32b3db1da6ac4f56354450d28d2a8c94ed37ecd4cb08ccacb43be7ef4a342a78",
       "bytes": 2862
     },
+    "skill/icm-video-qa/references/real-media-regression.md": {
+      "sha256": "061e5a25bd67cd1ae2a64ec87615cbece34f3ac9b7a49db3ee2527e12c2f2765",
+      "bytes": 2105
+    },
+    "skill/icm-video-qa/references/tool-evaluation.md": {
+      "sha256": "4d968555653e61186f7d8ff7d4a13b64c24af836a100980c480050f954c24f3a",
+      "bytes": 2634
+    },
     "skill/icm-video-qa/references/visual-tracking.md": {
       "sha256": "7303722a1d7c453ad6ffd832a29f1228dd046abf88106ad841705fc1d7b46b72",
       "bytes": 3178
+    },
+    "skill/icm-visual-continuity-qa/SKILL.md": {
+      "sha256": "a413a631b6cd01682d6186a00b7a908844e6ca6be587ad09bc1379624f1e8f86",
+      "bytes": 2046
     },
     "stages/01-intake/CONTEXT.md": {
       "sha256": "66e3e1632dc100aa9a0addb3f6c1168c9aeaa091827a89424ed25abc8ed123d8",
@@ -122,105 +227,29 @@
       "sha256": "5061ed138f80ca660d88967503f00aa4a50e3271c8bfaa820767ede0f093dbd0",
       "bytes": 624
     },
-    "tests/test_qa.py": {
-      "sha256": "2ee250b322801d476e95388bd2a0e14b2e6efbc40d560f481e1d6df1efef7f4a",
-      "bytes": 9194
+    "tests/test_detectors.py": {
+      "sha256": "9d5d66578230a3875f9a83ed92081f25674c460629c633cbcd6015f5df492714",
+      "bytes": 3119
     },
-    "skill/icm-video-qa/references/real-media-regression.md": {
-      "sha256": "061e5a25bd67cd1ae2a64ec87615cbece34f3ac9b7a49db3ee2527e12c2f2765",
-      "bytes": 2105
-    },
-    "scripts/pacing_triage.py": {
-      "sha256": "51a93568029b71d9cdc5bc6992f96b0d2e4304bd31b98a0bf3d34590e1d8f9ee",
-      "bytes": 3446
+    "tests/test_freeze_review.py": {
+      "sha256": "6188491ef28494d4bcbf2fb74939737495e3d8e8e0026a4699c25c4f8688637e",
+      "bytes": 4401
     },
     "tests/test_pacing_triage.py": {
       "sha256": "769edcabdb6922b4a2b6085f9c2121ea831d75ddba593cc7d343e754c06440a5",
       "bytes": 1098
     },
-    "evidence/real-media-validation-notes.md": {
-      "sha256": "7f1826118d1087ca3b2ec67008083748622e75c566593126f19d6c52f743073e",
-      "bytes": 2986
-    },
-    "CHANGELOG.md": {
-      "sha256": "ce75a9246c221a3348e584a2875fc366a0bd7ca76a3c9124f0dc3f4e05361d6e",
-      "bytes": 1658
-    },
-    "skill/icm-video-qa/references/tool-evaluation.md": {
-      "sha256": "4d968555653e61186f7d8ff7d4a13b64c24af836a100980c480050f954c24f3a",
-      "bytes": 2634
-    },
-    "scripts/detectors.py": {
-      "sha256": "7c5779bebdb4fabb621262179fbb50aae5caacfaed29d6f1222981c0bd96a779",
-      "bytes": 11710
-    },
-    "tests/test_detectors.py": {
-      "sha256": "9d5d66578230a3875f9a83ed92081f25674c460629c633cbcd6015f5df492714",
-      "bytes": 3119
-    },
-    "skill/icm-scene-pacing-qa/SKILL.md": {
-      "sha256": "c3527cfec2dd0e4ffe9c823ba49a45dde4b9132d6230edfd1fa88d574d0c28d1",
-      "bytes": 1167
-    },
-    "skill/icm-board-caption-qa/SKILL.md": {
-      "sha256": "6bbe55a0807e345392c7bc55d1dba2a46afad184de71a6f2e72a6a4ec1a91bc0",
-      "bytes": 1206
-    },
-    "skill/icm-narration-qa/SKILL.md": {
-      "sha256": "c112e8e3274c0f385eeb2962e875a329ad27b2f3e6e6a6aab5db299ebb6a3c25",
-      "bytes": 1299
-    },
-    "evidence/detector-pilot-notes.md": {
-      "sha256": "381236a45ec26b4e6f2a8395d1c3b21c882a4aafe68873bb6507e1d9b198c561",
-      "bytes": 4641
-    },
-    "scripts/visual_continuity.py": {
-      "sha256": "d2532df9ebcf903ae3980f3cdb5a23257dac04b75a55a6b02af93b1141ffe59a",
-      "bytes": 6321
-    },
-    "scripts/regression_report.py": {
-      "sha256": "04a0cb39b7cd59fa5c85150be5ed0fa7cc8ec7cf460d52584d6d0e4641555191",
-      "bytes": 3727
-    },
-    "tests/test_visual_regression.py": {
-      "sha256": "3e9fc122c0dd3048051872676bc04f2842434f3b311bcbb8390cddf6a8123502",
-      "bytes": 4405
-    },
-    "skill/icm-visual-continuity-qa/SKILL.md": {
-      "sha256": "a413a631b6cd01682d6186a00b7a908844e6ca6be587ad09bc1379624f1e8f86",
-      "bytes": 2046
-    },
-    "skill/icm-correction-regression-qa/SKILL.md": {
-      "sha256": "3c22b19d4629b1d6f80ce1b728c87d8868f5b64fed804556ad1d3bfd9cff303c",
-      "bytes": 1650
-    },
-    "evidence/visual-regression-pilot-notes.md": {
-      "sha256": "fb7bea7f2c9cd9188f243824043d6ce3dfa10d2a88a59052b769c0e60304486b",
-      "bytes": 4373
-    },
-    "examples/visual-regression-plans.md": {
-      "sha256": "cabd4b56c88665989f55f1f49142017a661bea79c0a0788ee7f3acee177c8b3d",
-      "bytes": 1582
-    },
-    "scripts/demo_seeded_quality.py": {
-      "sha256": "0da0d2f491a4144a6ba574d58570f32adb04f6d6aa3858e62325c33132751525",
-      "bytes": 8027
+    "tests/test_qa.py": {
+      "sha256": "2ee250b322801d476e95388bd2a0e14b2e6efbc40d560f481e1d6df1efef7f4a",
+      "bytes": 9194
     },
     "tests/test_seeded_demo.py": {
       "sha256": "b5b101a4f7c4caa7d5281e59e22a7406b0e018f9ff66377077a50d0e3c5d2b11",
       "bytes": 1400
     },
-    "evidence/seeded-live-action-demo-notes.md": {
-      "sha256": "bd579c8b8e3a601ebc6d335ea7ed4242273e25e4c9081d0b70133d37eb695119",
-      "bytes": 4819
-    },
-    "examples/independent-demo-walk.md": {
-      "sha256": "c995d708e07b01dab4672cdf65375ae3cbc2f3b35690c68e3f4d51292e373491",
-      "bytes": 3820
-    },
-    "docs/CONNECTIONS.md": {
-      "sha256": "a318c41bc407d6c3bfda0fec4fa9ca36577c80971053f1d824f45f9c787a1584",
-      "bytes": 4433
+    "tests/test_visual_regression.py": {
+      "sha256": "3e9fc122c0dd3048051872676bc04f2842434f3b311bcbb8390cddf6a8123502",
+      "bytes": 4405
     }
   }
 }

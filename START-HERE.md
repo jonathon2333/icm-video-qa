@@ -1,4 +1,4 @@
-# START HERE — version 1.4.0
+# START HERE — version 1.5.0 private candidate
 
 **Purpose:** independently decide whether an exact video is ready for human review/release, identify defects with timestamps, and make fixes durable without loading unrelated project history.
 

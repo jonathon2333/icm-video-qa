@@ -1,0 +1,233 @@
+{
+  "scope": "controlled encoded test cases, not natural defect accuracy or release approval",
+  "camera_source_sha256": "10e8a00c1599ab3a97af282da67e2ba7a7cbd0740914e3d8ba5b7c407f3a573b",
+  "cases": {
+    "synthetic_animation_seeded": {
+      "detector": {
+        "scope": "private actual-media detector candidates, not editor or release verdicts",
+        "sha256": "aca8fb2423d54c9ea6f54cae3c34bfc0d795def30e5ac17fd3d8b170b721a5dd",
+        "backend": "ffmpeg-freezedetect",
+        "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+        "noise": 0.003,
+        "duration_threshold_s": 1,
+        "starts_s": [
+          2.0,
+          7.0,
+          13.0
+        ],
+        "ends_s": [
+          5.0,
+          11.0
+        ],
+        "durations_s": [
+          3.0,
+          4.0
+        ],
+        "status": "REVIEW_CANDIDATES",
+        "note": "Intentional static boards are not defects; trailing freeze may have no reported end."
+      },
+      "plan": {
+        "artifact_sha256": "aca8fb2423d54c9ea6f54cae3c34bfc0d795def30e5ac17fd3d8b170b721a5dd",
+        "declared_holds": [
+          {
+            "start_s": 2,
+            "end_s": 5,
+            "reason": "deliberate fixture declaration"
+          },
+          {
+            "start_s": 7,
+            "end_s": 9,
+            "reason": "deliberate fixture declaration"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "start_s": 2,
+          "end_s": 5,
+          "category": "DECLARED_HOLD_REVIEW",
+          "uncovered": []
+        },
+        {
+          "start_s": 7,
+          "end_s": 11,
+          "category": "PARTIAL_HOLD_REVIEW",
+          "uncovered": [
+            {
+              "start_s": 9,
+              "end_s": 11
+            }
+          ]
+        },
+        {
+          "start_s": 13,
+          "end_s": null,
+          "category": "HOLD_OPEN_END",
+          "uncovered": null
+        }
+      ],
+      "observed": [
+        {
+          "start_s": 2.0,
+          "end_s": 5.0,
+          "category": "DECLARED_HOLD_REVIEW",
+          "uncovered": []
+        },
+        {
+          "start_s": 7.0,
+          "end_s": 11.0,
+          "category": "PARTIAL_HOLD_REVIEW",
+          "uncovered": [
+            {
+              "start_s": 9.0,
+              "end_s": 11.0
+            }
+          ]
+        },
+        {
+          "start_s": 13.0,
+          "end_s": null,
+          "category": "HOLD_OPEN_END",
+          "uncovered": null
+        }
+      ],
+      "matched": true
+    },
+    "synthetic_animation_clean": {
+      "detector": {
+        "scope": "private actual-media detector candidates, not editor or release verdicts",
+        "sha256": "eee3b20eea0867ef023a6a7b4a8124134e574155ec2589089ca8ee66c08f05b4",
+        "backend": "ffmpeg-freezedetect",
+        "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+        "noise": 0.003,
+        "duration_threshold_s": 1,
+        "starts_s": [],
+        "ends_s": [],
+        "durations_s": [],
+        "status": "REVIEW_CANDIDATES",
+        "note": "Intentional static boards are not defects; trailing freeze may have no reported end."
+      },
+      "plan": {
+        "artifact_sha256": "eee3b20eea0867ef023a6a7b4a8124134e574155ec2589089ca8ee66c08f05b4",
+        "declared_holds": []
+      },
+      "expected": [],
+      "observed": [],
+      "matched": true
+    },
+    "genuine_camera_clean": {
+      "detector": {
+        "scope": "private actual-media detector candidates, not editor or release verdicts",
+        "sha256": "182cb1d48717339da4986566052f69f810dfc6c47f941abeb6f81992e57ef36e",
+        "backend": "ffmpeg-freezedetect",
+        "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+        "noise": 0.003,
+        "duration_threshold_s": 1,
+        "starts_s": [],
+        "ends_s": [],
+        "durations_s": [],
+        "status": "REVIEW_CANDIDATES",
+        "note": "Intentional static boards are not defects; trailing freeze may have no reported end."
+      },
+      "plan": {
+        "artifact_sha256": "182cb1d48717339da4986566052f69f810dfc6c47f941abeb6f81992e57ef36e",
+        "declared_holds": []
+      },
+      "expected": [],
+      "observed": [],
+      "matched": true
+    },
+    "genuine_camera_seeded": {
+      "detector": {
+        "scope": "private actual-media detector candidates, not editor or release verdicts",
+        "sha256": "8eddf5783db00457cca9f537bced8179da1919fb95bedc7a47f82c19a39aedbd",
+        "backend": "ffmpeg-freezedetect",
+        "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+        "noise": 0.003,
+        "duration_threshold_s": 1,
+        "starts_s": [
+          1.0,
+          4.0,
+          9.0
+        ],
+        "ends_s": [
+          3.0,
+          7.0
+        ],
+        "durations_s": [
+          2.0,
+          3.0
+        ],
+        "status": "REVIEW_CANDIDATES",
+        "note": "Intentional static boards are not defects; trailing freeze may have no reported end."
+      },
+      "plan": {
+        "artifact_sha256": "8eddf5783db00457cca9f537bced8179da1919fb95bedc7a47f82c19a39aedbd",
+        "declared_holds": [
+          {
+            "start_s": 1,
+            "end_s": 3,
+            "reason": "deliberate fixture declaration"
+          },
+          {
+            "start_s": 4,
+            "end_s": 5.5,
+            "reason": "deliberate fixture declaration"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "start_s": 1,
+          "end_s": 3,
+          "category": "DECLARED_HOLD_REVIEW",
+          "uncovered": []
+        },
+        {
+          "start_s": 4,
+          "end_s": 7,
+          "category": "PARTIAL_HOLD_REVIEW",
+          "uncovered": [
+            {
+              "start_s": 5.5,
+              "end_s": 7
+            }
+          ]
+        },
+        {
+          "start_s": 9,
+          "end_s": null,
+          "category": "HOLD_OPEN_END",
+          "uncovered": null
+        }
+      ],
+      "observed": [
+        {
+          "start_s": 1.0,
+          "end_s": 3.0,
+          "category": "DECLARED_HOLD_REVIEW",
+          "uncovered": []
+        },
+        {
+          "start_s": 4.0,
+          "end_s": 7.0,
+          "category": "PARTIAL_HOLD_REVIEW",
+          "uncovered": [
+            {
+              "start_s": 5.5,
+              "end_s": 7.0
+            }
+          ]
+        },
+        {
+          "start_s": 9.0,
+          "end_s": null,
+          "category": "HOLD_OPEN_END",
+          "uncovered": null
+        }
+      ],
+      "matched": true
+    }
+  },
+  "all_matched": true
+}

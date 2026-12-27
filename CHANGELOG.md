@@ -1,4 +1,8 @@
 # Changelog
+## 1.5.0 — 2026-12-27 — private review candidate
+- Add hash-bound declared static-hold triage: planned still frames, exact uncovered overruns, unplanned spans, and open-end HOLD.
+- Validate ordered FFmpeg events, finite timestamps and source hash; preserve legacy freeze output fields.
+- Reproduce controlled seeded and clean animation and silent CC0 camera cases; no new dependencies, raw media, automatic creative verdict or release authority.
 ## 1.4.0 — reproducible two-lane benchmark
 - Add independently sourced silent CC0 camera benchmark and synthetic animation lane.
 - Generate deterministic deliberate defect spans, report candidate hits/cross-flags/controls, preserve exact clean reference and optional labeled comparison demo.

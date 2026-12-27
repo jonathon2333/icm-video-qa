@@ -2,6 +2,7 @@
 """Optional local-only scene, OCR and ASR triage. Receipts are private and not release verdicts."""
 import argparse,csv,hashlib,importlib.metadata,io,json,math,re,subprocess,tempfile
 from pathlib import Path
+from freeze_review import pair_intervals, classify, parse_events
 
 def digest(p):
     h=hashlib.sha256()
@@ -37,10 +38,17 @@ def scene_ffmpeg(path,threshold=.3,timeout=300):
 
 def freeze_ffmpeg(path,noise=.003,duration=2.0,timeout=300):
     positive(noise,1);positive(duration)
+    before_sha=digest(path)
     r=command(["ffmpeg","-hide_banner","-nostats","-threads","1","-xerror","-i",str(path),"-map","0:v:0","-an","-vf",f"freezedetect=n={noise}:d={duration}","-f","null","-"],timeout)
     log=r.stderr.decode(errors="replace")
     v=command(["ffmpeg","-version"]).stdout.decode().splitlines()[0]
-    return {**receipt(path,"ffmpeg-freezedetect",v),"noise":noise,"duration_threshold_s":duration,"starts_s":[float(x) for x in re.findall(r"freeze_start: ([0-9.]+)",log)],"ends_s":[float(x) for x in re.findall(r"freeze_end: ([0-9.]+)",log)],"durations_s":[float(x) for x in re.findall(r"freeze_duration: ([0-9.]+)",log)],"status":"REVIEW_CANDIDATES","note":"Intentional static boards are not defects; trailing freeze may have no reported end."}
+    base={**receipt(path,"ffmpeg-freezedetect",v),"noise":noise,"duration_threshold_s":duration}
+    if base["sha256"] != before_sha:
+        return {**base,"status":"HOLD_SOURCE_CHANGED","reason":"Source hash changed during detection"}
+    try: events=parse_events(log)
+    except ValueError as e:
+        return {**base,"status":"HOLD_INVALID_FREEZE_EVIDENCE","reason":str(e)}
+    return {**base,"starts_s":events["start"],"ends_s":events["end"],"durations_s":events["duration"],"status":"REVIEW_CANDIDATES","note":"Intentional static boards are not defects; trailing freeze may have no reported end."}
 
 def match_reference(segments,phrases):
     observed=tokens(" ".join(s["text"] for s in segments))
@@ -140,14 +148,25 @@ def main():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument("media",type=Path);a.add_argument("--out",type=Path,required=True)
     p=a.add_subparsers(dest="kind",required=True)
     s=p.add_parser("scene");s.add_argument("--backend",choices=["ffmpeg","pyscenedetect"],default="ffmpeg");s.add_argument("--threshold",type=float)
-    f=p.add_parser("freeze");f.add_argument("--noise",type=float,default=.003);f.add_argument("--duration",type=float,default=2.0)
+    f=p.add_parser("freeze");f.add_argument("--noise",type=float,default=.003);f.add_argument("--duration",type=float,default=2.0);f.add_argument("--hold-plan",type=Path,help="JSON hash-bound declared static holds; no auto-pass")
     o=p.add_parser("ocr");o.add_argument("--times",type=float,nargs="+",required=True);o.add_argument("--width",type=int,default=360);o.add_argument("--expected")
     t=p.add_parser("asr");t.add_argument("--model",type=Path,required=True);t.add_argument("--manifest",type=Path,required=True);t.add_argument("--reference",type=Path)
     args=a.parse_args();src=args.media.resolve(strict=True)
     if not src.is_file():raise ValueError("local media file required")
     if args.kind=="scene":
         result=scene_ffmpeg(src,args.threshold if args.threshold is not None else .3) if args.backend=="ffmpeg" else scene_pyscenedetect(src,args.threshold if args.threshold is not None else 27.0)
-    elif args.kind=="freeze":result=freeze_ffmpeg(src,args.noise,args.duration)
+    elif args.kind=="freeze":
+        result=freeze_ffmpeg(src,args.noise,args.duration)
+        if args.hold_plan and result["status"]=="REVIEW_CANDIDATES":
+            try:
+                plan_bytes=args.hold_plan.read_bytes()
+                plan=json.loads(plan_bytes)
+                intervals=pair_intervals(result["starts_s"],result["ends_s"],result["durations_s"])
+                result["hold_review"]=classify(intervals,plan,result["sha256"])
+                result["hold_plan_sha256"]=hashlib.sha256(plan_bytes).hexdigest()
+            except (ValueError,OSError) as e:
+                result["status"]="HOLD_INVALID_FREEZE_EVIDENCE"
+                result["reason"]=str(e)
     elif args.kind=="ocr":result=ocr(src,args.times,args.width,args.expected)
     else:
         result=transcribe(src,args.model,args.manifest)

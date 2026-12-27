@@ -1,0 +1,7 @@
+{
+  "artifact_sha256": "REPLACE_WITH_EXACT_MEDIA_SHA256",
+  "declared_holds": [
+    {"start_s": 2.0, "end_s": 5.0, "reason": "Fictional reading card"},
+    {"start_s": 7.0, "end_s": 9.0, "reason": "Fictional planned pause"}
+  ]
+}
