@@ -1,4 +1,8 @@
 # Changelog
+## 1.4.0 — reproducible two-lane benchmark
+- Add independently sourced silent CC0 camera benchmark and synthetic animation lane.
+- Generate deterministic deliberate defect spans, report candidate hits/cross-flags/controls, preserve exact clean reference and optional labeled comparison demo.
+- Independent walkthrough of five specialized skills; no raw footage in repo or automation of owner edits.
 ## 1.3.0 — visual continuity and correction regression
 - Add local manually anchored planar, source ROI, phone-envelope and camera-triage diagnostics.
 - Add hash-bound correction reports, mapped packet payload guards and explicit independent release HOLD.

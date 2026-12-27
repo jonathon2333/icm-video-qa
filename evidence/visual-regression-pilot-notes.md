@@ -11,7 +11,9 @@ Actual files are owner-authorized local material; no raw scenes, screenshots, pe
 | Exact protected packet spans, prior/corrected animation | Preserve unrelated stations | Recomputed video packet payload hashes match 2,727/2,727 prefix and 1,529/1,529 suffix = 4,256/4,256 unchanged ordered packet payloads. No claim about timing/audio from packet equality. |
 | Narrated animation before/after pacing | Map the same cue across revisions rather than equal times | Same-cue quiet span 4.674→1.674s, static candidate 7.667→4.792s. Reopened exact earlier/later hashes, hash-verified supporting private receipts and produced correction report. No exact guard payload equality claimed for the re-encoded retimed pair. Both reports remain HOLD pending independent comprehensive human/hybrid review. |
 
-## Separate live-action route
+## Separate live-action route (v1.3 historical status)
+
+The v1.4 [public-source benchmark](seeded-live-action-demo-notes.md) now tests deliberately seeded real camera footage; the owner-original access limitation below remains.
 No authorized raw recorded-camera file was available to the local runner in this pilot. Library metadata identified a prior direct user-uploaded recorded clip, but the materialization tool returned access scope 403; no bypass. Drive title searches yielded document references rather than exact video. Actual live-action coverage remains HOLD until the owner supplies an authorized raw camera master in the current task. The test suite includes a labeled synthetic dark/bright/blur fixture; this validates only the diagnostic code. Real-camera quality also needs focus, exposure, lighting, camera continuity, genuine dialogue/audio/noise, editorial pacing and native framing checks. No real/live-action certification from animation.
 
 ## Qualified local implementation

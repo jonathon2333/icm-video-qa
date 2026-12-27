@@ -43,6 +43,10 @@ python tests/test_visual_regression.py
 
 See [fictional input shapes](examples/visual-regression-plans.md). Only manually observed quads are eligible for planar diagnostics; OpenCV feature/occlusion detection is unqualified. Report evidence files must be relative to the plan directory, SHA-bound, and separately reviewed. Missing/retimed guard evidence is explicit HOLD, never a blanket acceptance.
 
+## Reproducible two-lane portfolio demo
+
+[Independent evidence walk](examples/independent-demo-walk.md) — generate a fictional animated board and a licensed real-camera benchmark with deliberately blurred, darkened, cropped and frozen intervals, compare against exact reference, and inspect documented cross-flags. [Results and source provenance](evidence/seeded-live-action-demo-notes.md). This demonstrates QA on controlled alterations, not recovery of missing source detail or autonomous editing. No video binaries are included.
+
 ## Quick start
 
 Install Python 3.10+ and FFmpeg/ffprobe for actual media measurements. The matrix decision self-test itself needs only Python.
