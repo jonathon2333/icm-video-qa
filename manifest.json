@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "scope": "private generic candidate awaiting explicit approval; no private media or production deployment",
-  "parent_commit": "862b13786f983cb69829ab6df6892608992641eb",
+  "version": "1.6.0",
+  "scope": "private generic candidate awaiting explicit approval; no private media, identities or production deployment",
+  "parent_commit": "1227c3f5b93b02276bf350c6eae5db08786c689b",
   "files": {
     ".gitignore": {
       "sha256": "a2d7ce984739e9f1955227846550ea75f7820a0b3ed417b376ac0cc0ca795076",
@@ -12,20 +12,20 @@
       "bytes": 422
     },
     "CHANGELOG.md": {
-      "sha256": "c997175cfb85e2b39b334c9c7a50647015d2600e868f3c4aac6c77badf12c015",
-      "bytes": 2108
+      "sha256": "42f6ed86e15194d98670ec834f8a575508d50f17fe6bcf8dcf5afad0b3e98ddd",
+      "bytes": 2597
     },
     "LICENSE": {
       "sha256": "175f886659404cf8f15bec647096b6329ee733cc416b115b68f4563df5ca4860",
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "32699a24d4b87b3b27bb1dbfc90cccc218dd4e8b7a2f58fa5a4450129d7ffd8f",
-      "bytes": 8450
+      "sha256": "c26dab9d28ad85010255a96b7e50996752bec0de32f9dc476f168e10c0c3f0df",
+      "bytes": 9079
     },
     "START-HERE.md": {
-      "sha256": "0626f75aea4dbdfa37befa5d3269f05a3f14e55e2d75009d969f64cb1a0d2608",
-      "bytes": 2843
+      "sha256": "ffb061cdf9adda6c32a233122fa47fc52e24431803bc6293a64b94e943f9db6e",
+      "bytes": 3072
     },
     "context/CONTEXT.md": {
       "sha256": "3d6f9da0ad15a41b5909d05ae9054e52f85aaf2973f6373b293ba562c698afbf",
@@ -34,6 +34,10 @@
     "docs/CONNECTIONS.md": {
       "sha256": "90e0161a2a65e4cf4206dfb57b138876e33da4090533131ae6ff87400ef72e58",
       "bytes": 4684
+    },
+    "evidence/audio-tail-benchmark.md": {
+      "sha256": "6844f6cbb6fd6d7fdf64ae82935708630b4e7d5fb6d2ff0931db2c641fe7c965",
+      "bytes": 3044
     },
     "evidence/detector-pilot-notes.md": {
       "sha256": "381236a45ec26b4e6f2a8395d1c3b21c882a4aafe68873bb6507e1d9b198c561",
@@ -79,6 +83,10 @@
       "sha256": "fb7bea7f2c9cd9188f243824043d6ce3dfa10d2a88a59052b769c0e60304486b",
       "bytes": 4373
     },
+    "examples/audio-tail-plan.json": {
+      "sha256": "d6af16475cefe6d20de1471ebe5d59074792dcda17ed4419ce3ded4c73ad36db",
+      "bytes": 173
+    },
     "examples/delivery-profile.json": {
       "sha256": "c75e59bffbb50f89e71aa26fcf62e029b7140cc962edeae037b72bca433a25af",
       "bytes": 671
@@ -118,6 +126,10 @@
     "memory/feedback-template.md": {
       "sha256": "c40129346877b54af273c9b767141b13be646e80f2e2dc87c1ff959f8ee5c55c",
       "bytes": 826
+    },
+    "scripts/audio_tail_review.py": {
+      "sha256": "14f5973eb60184f82fb113f968dc0e958ea6c6d1794027790c4eff1cad7d1901",
+      "bytes": 7110
     },
     "scripts/demo_freeze_holds.py": {
       "sha256": "8e82536192d6b52d08c1df1393da715664ade9fbe7224783a9de0118594453d8",
@@ -164,8 +176,8 @@
       "bytes": 1650
     },
     "skill/icm-narration-qa/SKILL.md": {
-      "sha256": "c112e8e3274c0f385eeb2962e875a329ad27b2f3e6e6a6aab5db299ebb6a3c25",
-      "bytes": 1299
+      "sha256": "e6e13ece3b3d1f39bd071fbb83d4ea9617d46dc25b129feaa8ec68d692feca76",
+      "bytes": 2463
     },
     "skill/icm-scene-pacing-qa/SKILL.md": {
       "sha256": "345063447c59af9f679b41dc336501e678fb1ce85c291ef5949b9df578ea2cc3",
@@ -226,6 +238,10 @@
     "stages/07-release/CONTEXT.md": {
       "sha256": "5061ed138f80ca660d88967503f00aa4a50e3271c8bfaa820767ede0f093dbd0",
       "bytes": 624
+    },
+    "tests/test_audio_tail_review.py": {
+      "sha256": "7b135839e9f05a564ac734da492af10f81a81c5cbcd966dee0c363d89934627a",
+      "bytes": 4452
     },
     "tests/test_detectors.py": {
       "sha256": "9d5d66578230a3875f9a83ed92081f25674c460629c633cbcd6015f5df492714",

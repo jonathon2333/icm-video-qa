@@ -19,7 +19,7 @@ Actual-media pilot: see [real-video testing notes](evidence/real-media-validatio
 
 ## Optional local detectors
 
-**Private candidate v1.5.0:** freeze triage can now compare measured intervals to a hash-bound declared reading-hold plan. See [controlled benchmark and limitations](evidence/freeze-hold-benchmark.md). This is not an automatic pass or edit decision.
+**v1.5.0:** freeze triage can now compare measured intervals to a hash-bound declared reading-hold plan. See [controlled benchmark and limitations](evidence/freeze-hold-benchmark.md). This is not an automatic pass or edit decision.
 
 See [actual detector pilot results](evidence/detector-pilot-notes.md). Stage-specific skills: [scene and pacing](skill/icm-scene-pacing-qa/SKILL.md), [boards and captions](skill/icm-board-caption-qa/SKILL.md), [spoken narration](skill/icm-narration-qa/SKILL.md).
 
@@ -63,6 +63,8 @@ python scripts/qa_matrix.py selftest
 python tests/test_qa.py
 python tests/test_pacing_triage.py
 ```
+
+**Private review candidate v1.6.0 — audio ending QA:** a separate hash-bound final audio-tail diagnostic measures full decoded PCM samples across every channel, distinguishes an over-threshold ending from a declared quiet tail, and holds on missing/ambiguous streams or end-timing inconsistencies. The threshold and duration are reviewer inputs, not universal publication standards. See [benchmark and limitations](evidence/audio-tail-benchmark.md), [example plan](examples/audio-tail-plan.json), and [narration skill](skill/icm-narration-qa/SKILL.md). This is a technical review, not speech recognition, editorial release, or an edit command.
 
 For a real video, make an **approved delivery profile** from [examples/delivery-profile.json](examples/delivery-profile.json), edit the exact dimensions, rational frame rate, duration, expected frame count, audio and black/hold spans. Remove settings that are not known instead of guessing. Keep sensitive source files outside this repository.
 

@@ -1,4 +1,8 @@
 # Changelog
+## 1.6.0 — 2026-12-27 — private review candidate
+- Add exact-artifact final decoded PCM tail peak/RMS and per-channel diagnostics, with configurable reviewed duration/threshold and stream end/duration consistency HOLD.
+- Separate technical tail reading from mandatory speech-boundary/listening review; no speech inference, true-peak oversampling, editing or release authority.
+- Add 10 tests (four encoded controls) and a private actual-media paired comparison summarized anonymously.
 ## 1.5.0 — 2026-12-27 — private review candidate
 - Add hash-bound declared static-hold triage: planned still frames, exact uncovered overruns, unplanned spans, and open-end HOLD.
 - Validate ordered FFmpeg events, finite timestamps and source hash; preserve legacy freeze output fields.
