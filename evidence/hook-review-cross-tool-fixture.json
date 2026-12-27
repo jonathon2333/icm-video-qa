@@ -1,0 +1,36 @@
+{
+  "schema": "video-qa-hook-diagnostic/1",
+  "export_sha256": "a028868bc084f766d11af0ed21979a0809af756e7969fd225603978300b9bfaa",
+  "source_sha256": "0736b37b26a92841e4cc217348583d14737b716931e26ca62ebb000bba700fe3",
+  "candidate_digest": "0e1e4ad8fdabe3ea7f6d810bd03a1c04acaa056037b44d1738b190e2d5d0fc68",
+  "review_sha256": "3cf2186155df60a8667f5b6ef2b0c69bbed6dd6e41089cf85458eda4298942c0",
+  "profile": "tiktok",
+  "selected_id": "a",
+  "duration_seconds": 8.0,
+  "video": {
+    "width": 720,
+    "height": 1280,
+    "audio_streams": 0
+  },
+  "scores": {
+    "audience_relevance": 2,
+    "immediate_clarity": 2,
+    "visible_or_audible_proof": 2,
+    "truth_and_context": 2,
+    "delivered_payoff": 2,
+    "phone_accessibility": 2
+  },
+  "editorial_score": 12,
+  "maximum_score": 12,
+  "timing_flags": [],
+  "observed_timestamps": {
+    "subject": 0.0,
+    "promise": 1.0,
+    "proof_preview": 2.0,
+    "payoff": 5.0
+  },
+  "editor_receipt_consistent": true,
+  "status": "REVIEW_EVIDENCE_RECORDED",
+  "limits": "Checks exact source/export bytes, duration and consistency of supplied human observations; not actual semantic detection, predictive reach, matrix PASS, entire-video approval, or publication authority.",
+  "publish": "NOT AUTHORIZED"
+}

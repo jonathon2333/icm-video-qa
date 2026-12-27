@@ -1,0 +1,25 @@
+{
+  "schema": "hook-editorial-review/1",
+  "candidate_digest": null,
+  "export_sha256": null,
+  "selected_id": null,
+  "review_mode": "human",
+  "reviewer": null,
+  "reviewed_at": null,
+  "human_review_completed": false,
+  "timings": {
+    "subject": {"second": null, "observation": null},
+    "promise": {"second": null, "observation": null},
+    "proof_preview": {"second": null, "observation": null},
+    "payoff": {"second": null, "observation": null}
+  },
+  "pacing_exception": null,
+  "criteria": {
+    "audience_relevance": {"score": null, "evidence": null},
+    "immediate_clarity": {"score": null, "evidence": null},
+    "visible_or_audible_proof": {"score": null, "evidence": null},
+    "truth_and_context": {"score": null, "evidence": null},
+    "delivered_payoff": {"score": null, "evidence": null},
+    "phone_accessibility": {"score": null, "evidence": null}
+  }
+}

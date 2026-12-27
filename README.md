@@ -64,7 +64,7 @@ python tests/test_qa.py
 python tests/test_pacing_triage.py
 ```
 
-**Private review candidate v1.6.0 — audio ending QA:** a separate hash-bound final audio-tail diagnostic measures full decoded PCM samples across every channel, distinguishes an over-threshold ending from a declared quiet tail, and holds on missing/ambiguous streams or end-timing inconsistencies. The threshold and duration are reviewer inputs, not universal publication standards. See [benchmark and limitations](evidence/audio-tail-benchmark.md), [example plan](examples/audio-tail-plan.json), and [narration skill](skill/icm-narration-qa/SKILL.md). This is a technical review, not speech recognition, editorial release, or an edit command.
+**Public generic v1.6.0 — audio ending QA:** a separate hash-bound final audio-tail diagnostic measures full decoded PCM samples across every channel, distinguishes an over-threshold ending from a declared quiet tail, and holds on missing/ambiguous streams or end-timing inconsistencies. The threshold and duration are reviewer inputs, not universal publication standards. See [benchmark and limitations](evidence/audio-tail-benchmark.md), [example plan](examples/audio-tail-plan.json), and [narration skill](skill/icm-narration-qa/SKILL.md). This is a technical review, not speech recognition, editorial release, or an edit command.
 
 For a real video, make an **approved delivery profile** from [examples/delivery-profile.json](examples/delivery-profile.json), edit the exact dimensions, rational frame rate, duration, expected frame count, audio and black/hold spans. Remove settings that are not known instead of guessing. Keep sensitive source files outside this repository.
 
@@ -84,3 +84,22 @@ The seven stages separate intake, planning, measurements, human review, bounded 
 ## Reuse and contribution
 
 The project is MIT-licensed. Use the thresholds as a **starting profile**, not universal laws or platform certification. Pin the actual destination requirements, source files and exact revision. Changes to a check should include a known failure, known good case and a held-out case, with before/after evidence and a safe rollback. Do not submit private footage, confidential output, credentials or customer data as bug reports or fixtures.
+
+
+## Opening hook and retention QA (v1.6.1 private candidate)
+
+The [2027 hook playbook](docs/HOOKS-2027.md) documents current official platform
+guidance, forecast boundaries and seven creative approaches. The optional
+`scripts/hook_review.py` supports standalone video or the separate Content
+Repurposing Tool hook-candidates and reviewer receipt contract. It independently
+reopens exact authorized source and export, checks measured duration, approved
+hook variant, timed subject/promise/proof/payoff observations, the six manual
+criteria and optional producer receipt. It does not choose footage, insert
+overlays, recognize claims, validate performance, clear the 200-control ledger
+or grant publication permission. Missing evidence remains HOLD.
+
+Use [the example brief](examples/hook-brief-template.json),
+[review template](examples/hook-review-template.json), and
+[feedback worksheet](examples/hook-experiment-template.json). See
+[validation notes](evidence/hook-review-notes.md) for actual tests and remaining
+integration limits. All existing approved v1.6.0 controls remain unchanged.

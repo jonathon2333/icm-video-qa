@@ -1,4 +1,4 @@
-# START HERE — version 1.6.0 private candidate
+# START HERE — version 1.6.1 private candidate
 
 **Purpose:** independently decide whether an exact video is ready for human review/release, identify defects with timestamps, and make fixes durable without loading unrelated project history.
 
@@ -19,3 +19,5 @@ If an approved delivery requires a quiet audio ending, use the optional hash-bou
 Use [visual continuity](skill/icm-visual-continuity-qa/SKILL.md) for declared anchors/foreground/phone clearance and [correction regression](skill/icm-correction-regression-qa/SKILL.md) to preserve exact mapped evidence and protect guard spans. Actual recorded and animated lane evidence are distinct.
 
 For a clean independent demonstration of the five specialized skills, follow [the two-lane evidence walk](examples/independent-demo-walk.md). The genuine-camera benchmark uses a verified silent CC0 clip and deliberate test defects, not owner footage. Synthetic animation remains a separate lane.
+
+For opening hooks, thumbnails, initial proof and payoff, use [the 2027 hook QA playbook](docs/HOOKS-2027.md). Run the independent diagnostic for a standalone final video or exact Content Repurposing Tool output and supplied actual human review. Record timed evidence and retain HOLDs; this is not an automatic semantic or release verdict.

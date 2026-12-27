@@ -1,4 +1,8 @@
 # Changelog
+## 1.6.1 — 2026-12-27 — private review candidate
+- Incorporate the 2027 hook research and seven approaches into the Video QA package.
+- Add independent source/export-hash-bound editorial evidence check, actual video duration inspection, standalone manual plan and optional Content Repurposing Tool receipt compatibility.
+- Add manual rubric, three-candidate review and matched retention feedback worksheet. No semantic detector, auto-edit, predictive reach, matrix control changes or publication authority. V1.6.0 remains approved.
 ## 1.6.0 — 2026-12-27 — private review candidate
 - Add exact-artifact final decoded PCM tail peak/RMS and per-channel diagnostics, with configurable reviewed duration/threshold and stream end/duration consistency HOLD.
 - Separate technical tail reading from mandatory speech-boundary/listening review; no speech inference, true-peak oversampling, editing or release authority.

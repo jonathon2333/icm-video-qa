@@ -1,4 +1,4 @@
-# Connected components — ICM Video QA v1.5.0 private candidate
+# Connected components — ICM Video QA v1.6.1 private candidate
 
 This is a local-first evidence evaluator, not an editor or a video-generation/publishing integration. Start with START-HERE.md and the suitable stage skill. The mechanical probe, detector diagnostics, synthetic matrices and human release checks are distinct.
 
@@ -15,3 +15,5 @@ This is a local-first evidence evaluator, not an editor or a video-generation/pu
 | Supported storage/file connector and editor or destination platform | Optional external retrieval, repair handoff and release checks only | Verify exact attachment/file access, native account/route and separate owner action approval. No storage, editor, social connector or scheduled publisher runs from this repo. | Refuse inaccessible/unauthorized media; use local fixture/QA plan, do not upload or post. |
 
 No model API, OpenAI account, agents framework, cloud upload or video-generation service is required for the core; local codec/model optional tools are external, not bundled. Verify versions and applicable licenses before installing, and don't assume distribution or model rights from this repo's MIT license. Never place private footage, transcripts, source credentials, raw reviewer evidence or client data in the public repo. Keep each release human-approved. See evidence/detector-pilot-notes.md, evidence/visual-regression-pilot-notes.md, evidence/seeded-live-action-demo-notes.md and the independent walk for exact observed limits. Baseline thresholds are unchanged; the candidate adds optional hold-plan classification and stricter freeze-event validation.
+
+**Opening hook QA:** the optional hook diagnostic requires only Python 3.10+ and ffprobe, authorized source/export and an actual human-reviewed hook plan. Optional Content Repurposing Tool v0.1.1-compatible JSON receipts are inputs only; that repository is not required to use the standalone path. No automatic transcript analysis, editing, posting or analytics connection.

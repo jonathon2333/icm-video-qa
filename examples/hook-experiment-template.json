@@ -1,0 +1,23 @@
+{
+  "schema":"hook-experiment/1",
+  "hypothesis":null,
+  "single_variable":null,
+  "platform":null,
+  "account_alias":null,
+  "audience":null,
+  "format":null,
+  "topic_match":null,
+  "length_match":null,
+  "primary_metric_and_definition":null,
+  "minimum_pairs":3,
+  "minimum_relevant_observations_per_post":100,
+  "comparison_windows_hours":[24,168],
+  "local_design_not_platform_rule":true,
+  "observations":[
+    {"variant":null,"native_id":null,"posted_at":null,"observed_at":null,"duration_seconds":null,"organic_or_paid":null,"traffic":null,"exposure_count":null,"exposure_definition":null,"retention_1s":null,"retention_2s":null,"retention_3s":null,"retention_6s":null,"stayed_to_watch":null,"average_watch_seconds":null,"completion":null,"shares":null,"saves":null,"comments":null,"qualified_actions":null,"evidence":null}
+  ],
+  "confounders":[],
+  "result":"HOLD — missing actual evidence",
+  "next_test":null,
+  "publish":"NOT AUTHORIZED"
+}

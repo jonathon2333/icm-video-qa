@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "scope": "private generic candidate awaiting explicit approval; no private media, identities or production deployment",
-  "parent_commit": "1227c3f5b93b02276bf350c6eae5db08786c689b",
+  "parent_commit": "d4d3429d5f8e470dc8bd44c7461c1ba20ed750c1",
   "files": {
     ".gitignore": {
       "sha256": "a2d7ce984739e9f1955227846550ea75f7820a0b3ed417b376ac0cc0ca795076",
@@ -12,28 +12,32 @@
       "bytes": 422
     },
     "CHANGELOG.md": {
-      "sha256": "42f6ed86e15194d98670ec834f8a575508d50f17fe6bcf8dcf5afad0b3e98ddd",
-      "bytes": 2597
+      "sha256": "ac71eadc74d38256e87c9b83eb9550ba8efe5f669d1d5963d31f7640de068743",
+      "bytes": 3133
     },
     "LICENSE": {
       "sha256": "175f886659404cf8f15bec647096b6329ee733cc416b115b68f4563df5ca4860",
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "c26dab9d28ad85010255a96b7e50996752bec0de32f9dc476f168e10c0c3f0df",
-      "bytes": 9079
+      "sha256": "0a17549889f003c16553b17b894a86054fdd8d10d157651409ae51d6753d86db",
+      "bytes": 10161
     },
     "START-HERE.md": {
-      "sha256": "ffb061cdf9adda6c32a233122fa47fc52e24431803bc6293a64b94e943f9db6e",
-      "bytes": 3072
+      "sha256": "5fb1971582d55f86ecd759977c436228feb4825a4294c152cfe8a819c3b39f71",
+      "bytes": 3412
     },
     "context/CONTEXT.md": {
       "sha256": "3d6f9da0ad15a41b5909d05ae9054e52f85aaf2973f6373b293ba562c698afbf",
       "bytes": 1405
     },
     "docs/CONNECTIONS.md": {
-      "sha256": "90e0161a2a65e4cf4206dfb57b138876e33da4090533131ae6ff87400ef72e58",
-      "bytes": 4684
+      "sha256": "7a3c93f04df0d949614f547d21a087b1823d5b9753cb74a9c5222b9ae5a90042",
+      "bytes": 5059
+    },
+    "docs/HOOKS-2027.md": {
+      "sha256": "9aee2d8f36947d6bc50e1ba1428d15b5ba48e9c455a2974cc57d4506b12b9501",
+      "bytes": 11382
     },
     "evidence/audio-tail-benchmark.md": {
       "sha256": "6844f6cbb6fd6d7fdf64ae82935708630b4e7d5fb6d2ff0931db2c641fe7c965",
@@ -54,6 +58,22 @@
     "evidence/freeze-hold-regression.txt": {
       "sha256": "fd6619682d2527a353049dc40a55ec9bb321b3fd7b76359eef0d7babd4808601",
       "bytes": 559
+    },
+    "evidence/hook-review-cross-tool-fixture.json": {
+      "sha256": "a0ce3064f71696f24ab5717e790fd662b3f7a66c1edb28e3e01552e7b2ca9aa4",
+      "bytes": 1253
+    },
+    "evidence/hook-review-matrix-results.json": {
+      "sha256": "988af16213e233a7479dbd574c8bb49adfe779bd60cd32234c66c72cde0aa578",
+      "bytes": 239
+    },
+    "evidence/hook-review-notes.md": {
+      "sha256": "bbdff3afba168203c8aed4dbe19d3d68c736b2cfc500c5a6227053b6ef7163c9",
+      "bytes": 3955
+    },
+    "evidence/hook-review-test-results.txt": {
+      "sha256": "066f8f101bd1a6b287338a7ecb6ab24626604ed6b813f0d31776b5693b2d9bd0",
+      "bytes": 207
     },
     "evidence/integration-test-results.txt": {
       "sha256": "1068d22eb00f27f1ebceabcf2cb193e48bd08f094e78abf562cd85a743121028",
@@ -95,6 +115,18 @@
       "sha256": "f1543de5f518e9ced63c703cf6965b2bdbbcf7128eb52ba6ce87a2b421b1ac6f",
       "bytes": 230
     },
+    "examples/hook-brief-template.json": {
+      "sha256": "24dd45fe6b0a4006127af84c1741afd2ba5c5f75c37ff02c4c5772e4d569e3a4",
+      "bytes": 705
+    },
+    "examples/hook-experiment-template.json": {
+      "sha256": "d57da5a0ffd8e710e4f7b07db4725647869a240c0a7081b7f3192d5413bd6341",
+      "bytes": 955
+    },
+    "examples/hook-review-template.json": {
+      "sha256": "b4669ab89490349cfe744457653cf38d7c9bc2bf16d34cd8d8d118d2234c476a",
+      "bytes": 879
+    },
     "examples/independent-demo-walk.md": {
       "sha256": "c995d708e07b01dab4672cdf65375ae3cbc2f3b35690c68e3f4d51292e373491",
       "bytes": 3820
@@ -124,8 +156,8 @@
       "bytes": 363461
     },
     "memory/feedback-template.md": {
-      "sha256": "c40129346877b54af273c9b767141b13be646e80f2e2dc87c1ff959f8ee5c55c",
-      "bytes": 826
+      "sha256": "f46f5848422214333e02a8c1d7b3e60d33055ff38419bba289e0dab9d96287a4",
+      "bytes": 1343
     },
     "scripts/audio_tail_review.py": {
       "sha256": "14f5973eb60184f82fb113f968dc0e958ea6c6d1794027790c4eff1cad7d1901",
@@ -146,6 +178,10 @@
     "scripts/freeze_review.py": {
       "sha256": "414a213118de6a92eb24f4df6de45365697a0853ec2e069ed160ac92117f6d29",
       "bytes": 4619
+    },
+    "scripts/hook_review.py": {
+      "sha256": "bb28e81bed8e59b9fb202e8de4489688711785f8718279ba53746ed846559146",
+      "bytes": 13143
     },
     "scripts/pacing_triage.py": {
       "sha256": "51a93568029b71d9cdc5bc6992f96b0d2e4304bd31b98a0bf3d34590e1d8f9ee",
@@ -184,8 +220,8 @@
       "bytes": 1752
     },
     "skill/icm-video-qa/SKILL.md": {
-      "sha256": "cac1595f3dc75a297dedbd2f466976f00db01cb84d55cc3b4e89b111f338a705",
-      "bytes": 3643
+      "sha256": "5b38bcb84b4c23547abc6566d13ee7eb37f4fece9eb15083ddaed046aefd75aa",
+      "bytes": 4279
     },
     "skill/icm-video-qa/references/audio-access-delivery.md": {
       "sha256": "3faca2cf9fce5fd696c3e9e401349636babcaf5dd08714cc39343982585833b9",
@@ -224,8 +260,8 @@
       "bytes": 604
     },
     "stages/04-review/CONTEXT.md": {
-      "sha256": "9b8db3dda03e78d5a8f6d3559439fc23dcf1c949e00df73746461c2fa5c9810f",
-      "bytes": 652
+      "sha256": "d004782c1c2a8e78bc2b571d23c3e5d061d7a2be2f366b37030d410c46670c46",
+      "bytes": 1040
     },
     "stages/05-repair/CONTEXT.md": {
       "sha256": "6495a90a0bcf3221415eb1ec029a8f717b79fe385aef2bd5897fb9ef3f0d15dd",
@@ -250,6 +286,10 @@
     "tests/test_freeze_review.py": {
       "sha256": "6188491ef28494d4bcbf2fb74939737495e3d8e8e0026a4699c25c4f8688637e",
       "bytes": 4401
+    },
+    "tests/test_hook_review.py": {
+      "sha256": "60feea7c157f4eb969829bf2e6e8b10b366699397f04fcaa1c9ac8f210ff8eb3",
+      "bytes": 7092
     },
     "tests/test_pacing_triage.py": {
       "sha256": "769edcabdb6922b4a2b6085f9c2121ea831d75ddba593cc7d343e754c06440a5",

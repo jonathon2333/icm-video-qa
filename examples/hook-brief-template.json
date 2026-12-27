@@ -1,0 +1,22 @@
+{
+  "schema": "video-qa-hook-brief/1",
+  "source_approved": false,
+  "source_sha256": null,
+  "source_reference": null,
+  "brand_id": null,
+  "account_alias": null,
+  "profile": "tiktok",
+  "viewer_goal": null,
+  "selected_id": "example",
+  "variants": [{
+    "id": "example",
+    "approach": "result-first",
+    "fact_id": "fictional-1",
+    "text": "Watch this sample become a short.",
+    "evidence": "Fictional example only; replace with authorized source and approved evidence.",
+    "delivery": "visual-action",
+    "visual_plan": "Show actual input and output immediately.",
+    "payoff_plan": "Show the verified result.",
+    "hypothesis": "Result-first may help viewers understand value."
+  }]
+}
