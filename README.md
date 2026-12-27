@@ -13,6 +13,8 @@ A reusable, local-first quality-assurance skill for authored and AI-assisted vid
 
 **Evidence boundary:** the 1,000 rows are independently executable synthetic decision/routing scenarios, derived from 200 substantive controls. They are not 1,000 real defects detected in live videos. Fixture tests exercise the evidence gate and selected mechanical measurements on tiny generated test videos. Human, factual, rights, occlusion, physical tracking, perceived quality and release checks still need actual evidence and review. No live publishing, automatic external actions, OCR/ASR accuracy claims, production certification or accessibility certification.
 
+Actual-media pilot: see [real-video testing notes](evidence/real-media-validation-notes.md) and [paired regression workflow](skill/icm-video-qa/references/real-media-regression.md). Testing five real files does not extend the synthetic-case count. See the [upstream tool evaluation](skill/icm-video-qa/references/tool-evaluation.md) for prioritized future detector experiments.
+
 ## Quick start
 
 Install Python 3.10+ and FFmpeg/ffprobe for actual media measurements. The matrix decision self-test itself needs only Python.
@@ -21,6 +23,7 @@ Install Python 3.10+ and FFmpeg/ffprobe for actual media measurements. The matri
 python scripts/qa_matrix.py build
 python scripts/qa_matrix.py selftest
 python tests/test_qa.py
+python tests/test_pacing_triage.py
 ```
 
 For a real video, make an **approved delivery profile** from [examples/delivery-profile.json](examples/delivery-profile.json), edit the exact dimensions, rational frame rate, duration, expected frame count, audio and black/hold spans. Remove settings that are not known instead of guessing. Keep sensitive source files outside this repository.

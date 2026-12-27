@@ -15,3 +15,5 @@ Resolve the exact delivered artifact and latest owner-approved brief before test
 7. **Release gate:** use [evidence contract](references/evidence-contract.md), not average percentages. Any applicable failure or unresolved HOLD blocks ready status by default. Reviewed NA needs reason and named reviewer. A ready ledger is not permission to publish; obtain required approval and verify each destination separately.
 
 Record directly observable evidence; if an assertion isn't supported, mark HOLD rather than guess. No credentials, public posting, unauthorized spending, training of voices, external transfers, or sharing private material as part of a QA run. Preserve the user's workflow and creative decisions.
+
+For changes to existing videos, read [real-media regression](references/real-media-regression.md). Run the quiet-span triage separately on both versions when pacing is disputed. Log paired cue anchors and distinguish quiet candidates and sampled visual observations from verified defects or full playback.

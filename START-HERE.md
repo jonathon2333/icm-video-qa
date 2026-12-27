@@ -1,4 +1,4 @@
-# START HERE — version 1.0.0
+# START HERE — version 1.1.0
 
 **Purpose:** independently decide whether an exact video is ready for human review/release, identify defects with timestamps, and make fixes durable without loading unrelated project history.
 
@@ -10,4 +10,4 @@
 6. Keep previous accepted media immutable. Make a bounded proof, fix the first failure, replay known-good and known-bad cases, then QA the new complete output. Log changes in a project-local copy of `memory/feedback-template.md`.
 7. Report PASS, FAIL, HOLD or reviewed NA distinctly, separate actual mechanical evidence from human judgement, and carry the exact approval gate. Verify each destination separately only if the owner authorized publication.
 
-No model access or agent framework is required. This skill can be read by one human or one AI operator. The public repository contains synthetic fixtures and generic instructions only.
+No model access or agent framework is required. This skill can be read by one human or one AI operator. The public repository contains synthetic fixtures, generic instructions and anonymized actual-media validation notes; no raw user media.

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "scope": "public generic QA skill, no real user project assets",
+  "version": "1.1.0",
+  "scope": "public generic QA skill, anonymized real-media notes, no real user project assets",
   "files": {
     ".gitignore": {
       "sha256": "a2d7ce984739e9f1955227846550ea75f7820a0b3ed417b376ac0cc0ca795076",
@@ -15,12 +15,12 @@
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "aeff986d99d1c16f6dc5216300c3bc0dd82306ccfeedfe552afaebe2b22a4a70",
-      "bytes": 4816
+      "sha256": "1ae65a583d5e8b1225f86f67acdbbdf915bedae79ce54a0529c3b208e65bff27",
+      "bytes": 5230
     },
     "START-HERE.md": {
-      "sha256": "0f5290c695402430394b49ff98e3701658deecacf40fd9fdeba4b195cde99471",
-      "bytes": 1846
+      "sha256": "d23cfe45eecf65e8a1536ecf4fa87d42730a353f54e0d42ede3aef1c430ab29c",
+      "bytes": 1902
     },
     "context/CONTEXT.md": {
       "sha256": "3d6f9da0ad15a41b5909d05ae9054e52f85aaf2973f6373b293ba562c698afbf",
@@ -79,8 +79,8 @@
       "bytes": 12128
     },
     "skill/icm-video-qa/SKILL.md": {
-      "sha256": "bf6afa559fd66fc6317535451f019d9bb728e4e72bf778c5fdbf23cb2faf24c4",
-      "bytes": 3336
+      "sha256": "cac1595f3dc75a297dedbd2f466976f00db01cb84d55cc3b4e89b111f338a705",
+      "bytes": 3643
     },
     "skill/icm-video-qa/references/audio-access-delivery.md": {
       "sha256": "3faca2cf9fce5fd696c3e9e401349636babcaf5dd08714cc39343982585833b9",
@@ -125,6 +125,30 @@
     "tests/test_qa.py": {
       "sha256": "2ee250b322801d476e95388bd2a0e14b2e6efbc40d560f481e1d6df1efef7f4a",
       "bytes": 9194
+    },
+    "skill/icm-video-qa/references/real-media-regression.md": {
+      "sha256": "061e5a25bd67cd1ae2a64ec87615cbece34f3ac9b7a49db3ee2527e12c2f2765",
+      "bytes": 2105
+    },
+    "scripts/pacing_triage.py": {
+      "sha256": "51a93568029b71d9cdc5bc6992f96b0d2e4304bd31b98a0bf3d34590e1d8f9ee",
+      "bytes": 3446
+    },
+    "tests/test_pacing_triage.py": {
+      "sha256": "769edcabdb6922b4a2b6085f9c2121ea831d75ddba593cc7d343e754c06440a5",
+      "bytes": 1098
+    },
+    "evidence/real-media-validation-notes.md": {
+      "sha256": "7f1826118d1087ca3b2ec67008083748622e75c566593126f19d6c52f743073e",
+      "bytes": 2986
+    },
+    "CHANGELOG.md": {
+      "sha256": "41766b762c9f29aa8283d00fd225682aeb2d7c04cbaf2c563c91c224387659e2",
+      "bytes": 521
+    },
+    "skill/icm-video-qa/references/tool-evaluation.md": {
+      "sha256": "ba48a41e977f3f5238f089f25b93ff71a7d27519c5cc67e6bb79927dcfc28158",
+      "bytes": 2314
     }
   }
 }

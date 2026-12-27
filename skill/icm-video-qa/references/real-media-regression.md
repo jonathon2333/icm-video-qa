@@ -1,0 +1,10 @@
+# Actual media regression
+Run the probe against the prior version and exact candidate separately; retain hashes, expected profiles, decode results, and receipts privately. A synthetic case does not count as a video reviewed. Read actual rendered frames at corresponding cues, not equal wall-clock times when edits change duration. Record expected vs actual and timestamp mappings, including whether any issue is untested. A baseline without an approved profile is diagnostic only.
+
+## Pacing / silence
+`python scripts/pacing_triage.py prior.mp4 --out prior-pacing.json`
+`python scripts/pacing_triage.py candidate.mp4 --out candidate-pacing.json`
+Use identical configured quiet threshold and duration for a paired result; defaults are -35 dB, minimum 0.8 s, long candidates >3 s. Compare the count, duration, and matched spans, not just runtime. Inspect each candidate with visual motion, intended reading holds, speech timing, breaths, and cue map. Preserve natural pauses; do not trim automatically. No-audio deliverables are not narration failures if approved silent. Multiple audio streams require a deliberate mix selection. Compare quiet-span findings at actual corresponding cues, preserve each spoken phrase and guard spans, and rerun mechanical QA after the final export. This script does not prove perceptual quality, semantic continuity or lip sync.
+
+## Evidence
+For each correction save the original and revised artifact hashes, earlier/later frame anchor or cue, observed defect, precise repair, observed post-fix result, and remaining HOLD. Sample phone-sized content at transitions, opening, end card and each meaningful content hold. A landscape source inside a portrait canvas can be technically valid while the embedded lettering is too small. Check native-platform overlays and display fit separately. A visual preview or silent master cannot verify a native added music mix. Confirm separate story labels and ordering from approved source ledger, not a filename or views ranking. Keep identities, raw footage, frames, proprietary stories and private hashes out of public contributions.
