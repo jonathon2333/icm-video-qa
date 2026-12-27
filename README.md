@@ -31,6 +31,18 @@ python tests/test_detectors.py
 
 Model manifest requires an explicit revision and SHA-256 mapping for model.bin, tokenizer.json, config.json and all other required offline assets. Reference is a JSON list of strings or objects with text, start_s and end_s. PySceneDetect 0.7.4 adapter is held pending dependency qualification; FFmpeg is a tested separate fallback. OCR and ASR are candidate evidence, not quality verdicts.
 
+## Visual continuity and timestamped correction reports
+
+See [v1.3 private-media pilot summary](evidence/visual-regression-pilot-notes.md), [visual continuity skill](skill/icm-visual-continuity-qa/SKILL.md), and [correction/regression skill](skill/icm-correction-regression-qa/SKILL.md). Plan a private exact-frame or ROI check, then run:
+
+```sh
+python scripts/visual_continuity.py private-visual-plan.json --out private-visual-result.json
+python scripts/regression_report.py before.mp4 after.mp4 private-correction-plan.json --out private-report.json
+python tests/test_visual_regression.py
+```
+
+See [fictional input shapes](examples/visual-regression-plans.md). Only manually observed quads are eligible for planar diagnostics; OpenCV feature/occlusion detection is unqualified. Report evidence files must be relative to the plan directory, SHA-bound, and separately reviewed. Missing/retimed guard evidence is explicit HOLD, never a blanket acceptance.
+
 ## Quick start
 
 Install Python 3.10+ and FFmpeg/ffprobe for actual media measurements. The matrix decision self-test itself needs only Python.

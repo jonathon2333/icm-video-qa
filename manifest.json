@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "scope": "public generic QA skill, anonymized real-media notes, no real user project assets",
   "files": {
     ".gitignore": {
@@ -15,12 +15,12 @@
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "2f9bfbffa294f22dfaf2a93b33b9a76e4f70e8d8e780640151120fbac82355a6",
-      "bytes": 6407
+      "sha256": "bc4153685f31b5aaf12227215fbdb409fa7d616d078a328ba5e9467f6a6dc073",
+      "bytes": 7363
     },
     "START-HERE.md": {
-      "sha256": "49bc43624ae05e6071b3f1616bd2c9bf768ef61654afaab551d5b3eedfd1f8c5",
-      "bytes": 2225
+      "sha256": "7419505a3dbc6b70c6acff5b63c5ac272a7eb74aae5ec895805538441531759f",
+      "bytes": 2528
     },
     "context/CONTEXT.md": {
       "sha256": "3d6f9da0ad15a41b5909d05ae9054e52f85aaf2973f6373b293ba562c698afbf",
@@ -143,8 +143,8 @@
       "bytes": 2986
     },
     "CHANGELOG.md": {
-      "sha256": "9afe69715c5c5f02386d3822c55bef8bca88e7e72f5a4957d26e2150e7a27197",
-      "bytes": 866
+      "sha256": "abcef27dfe2215785200caa4be9112482463d55484bc4461c8c40463ae41dd89",
+      "bytes": 1257
     },
     "skill/icm-video-qa/references/tool-evaluation.md": {
       "sha256": "4d968555653e61186f7d8ff7d4a13b64c24af836a100980c480050f954c24f3a",
@@ -173,6 +173,34 @@
     "evidence/detector-pilot-notes.md": {
       "sha256": "381236a45ec26b4e6f2a8395d1c3b21c882a4aafe68873bb6507e1d9b198c561",
       "bytes": 4641
+    },
+    "scripts/visual_continuity.py": {
+      "sha256": "d2532df9ebcf903ae3980f3cdb5a23257dac04b75a55a6b02af93b1141ffe59a",
+      "bytes": 6321
+    },
+    "scripts/regression_report.py": {
+      "sha256": "04a0cb39b7cd59fa5c85150be5ed0fa7cc8ec7cf460d52584d6d0e4641555191",
+      "bytes": 3727
+    },
+    "tests/test_visual_regression.py": {
+      "sha256": "3e9fc122c0dd3048051872676bc04f2842434f3b311bcbb8390cddf6a8123502",
+      "bytes": 4405
+    },
+    "skill/icm-visual-continuity-qa/SKILL.md": {
+      "sha256": "a413a631b6cd01682d6186a00b7a908844e6ca6be587ad09bc1379624f1e8f86",
+      "bytes": 2046
+    },
+    "skill/icm-correction-regression-qa/SKILL.md": {
+      "sha256": "3c22b19d4629b1d6f80ce1b728c87d8868f5b64fed804556ad1d3bfd9cff303c",
+      "bytes": 1650
+    },
+    "evidence/visual-regression-pilot-notes.md": {
+      "sha256": "e0688dc8f97d33845083f5e4321b9ae517f469ff07a9aa51dbfd633f0bf776c5",
+      "bytes": 4175
+    },
+    "examples/visual-regression-plans.md": {
+      "sha256": "cabd4b56c88665989f55f1f49142017a661bea79c0a0788ee7f3acee177c8b3d",
+      "bytes": 1582
     }
   }
 }

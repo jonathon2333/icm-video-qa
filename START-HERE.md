@@ -1,4 +1,4 @@
-# START HERE — version 1.2.0
+# START HERE — version 1.3.0
 
 **Purpose:** independently decide whether an exact video is ready for human review/release, identify defects with timestamps, and make fixes durable without loading unrelated project history.
 
@@ -13,3 +13,5 @@
 No model access or agent framework is required. This skill can be read by one human or one AI operator. The public repository contains synthetic fixtures, generic instructions and anonymized actual-media validation notes; no raw user media.
 
 For optional local detector triage, choose only the relevant specialized [scene/pacing](skill/icm-scene-pacing-qa/SKILL.md), [board/caption](skill/icm-board-caption-qa/SKILL.md), or [narration](skill/icm-narration-qa/SKILL.md) skill. Retain their candidates inside the private Measure→Review→Repair→Regression flow.
+
+Use [visual continuity](skill/icm-visual-continuity-qa/SKILL.md) for declared anchors/foreground/phone clearance and [correction regression](skill/icm-correction-regression-qa/SKILL.md) to preserve exact mapped evidence and protect guard spans. Actual recorded and animated lane evidence are distinct.

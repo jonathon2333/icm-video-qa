@@ -1,4 +1,8 @@
 # Changelog
+## 1.3.0 — visual continuity and correction regression
+- Add local manually anchored planar, source ROI, phone-envelope and camera-triage diagnostics.
+- Add hash-bound correction reports, mapped packet payload guards and explicit independent release HOLD.
+- Add two specialized skills, synthetic fixtures and anonymized real animation validation; actual live-action coverage remains HOLD.
 ## 1.2.0 — optional detector pilot
 - Local scene/freeze, Tesseract OCR and offline faster-whisper diagnostics, paired with three specialized ICM skills.
 - Actual-media and synthetic-fixture evidence, explicit unqualified PySceneDetect HOLD and quality roadmap.
