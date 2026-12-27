@@ -1,4 +1,6 @@
-# Optional tooling evaluation — 2026-12-26
+# Optional tooling evaluation — 2026-12-26 research snapshot
+
+**v1.2 follow-up:** see [actual detector pilot results](../../../evidence/detector-pilot-notes.md). Local FFmpeg scene/freezes, Tesseract OCR and offline ASR now have tested adapters; PySceneDetect remains dependency HOLD. This earlier table records proposed validation, not current completed status.
 
 The core remains an interpretable evidence contract and a local, FFmpeg-first workflow. These are upstream research candidates, not bundled dependencies, integrations or measured accuracy claims.
 

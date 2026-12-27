@@ -15,6 +15,22 @@ A reusable, local-first quality-assurance skill for authored and AI-assisted vid
 
 Actual-media pilot: see [real-video testing notes](evidence/real-media-validation-notes.md) and [paired regression workflow](skill/icm-video-qa/references/real-media-regression.md). Testing five real files does not extend the synthetic-case count. See the [upstream tool evaluation](skill/icm-video-qa/references/tool-evaluation.md) for prioritized future detector experiments.
 
+## Optional local detectors
+
+See [actual detector pilot results](evidence/detector-pilot-notes.md). Stage-specific skills: [scene and pacing](skill/icm-scene-pacing-qa/SKILL.md), [boards and captions](skill/icm-board-caption-qa/SKILL.md), [spoken narration](skill/icm-narration-qa/SKILL.md).
+
+For authorized local files only (outputs stay private):
+
+```sh
+python scripts/detectors.py video.mp4 --out scene.json scene --threshold .3
+python scripts/detectors.py video.mp4 --out freezes.json freeze --duration 2
+python scripts/detectors.py video.mp4 --out board.json ocr --times 5 5.5 6 --width 360 --expected "Example heading"
+python scripts/detectors.py video.mp4 --out spoken.json asr --model /local/model --manifest model.json --reference cues.json
+python tests/test_detectors.py
+```
+
+Model manifest requires an explicit revision and SHA-256 mapping for model.bin, tokenizer.json, config.json and all other required offline assets. Reference is a JSON list of strings or objects with text, start_s and end_s. PySceneDetect 0.7.4 adapter is held pending dependency qualification; FFmpeg is a tested separate fallback. OCR and ASR are candidate evidence, not quality verdicts.
+
 ## Quick start
 
 Install Python 3.10+ and FFmpeg/ffprobe for actual media measurements. The matrix decision self-test itself needs only Python.

@@ -1,4 +1,4 @@
-# START HERE — version 1.1.0
+# START HERE — version 1.2.0
 
 **Purpose:** independently decide whether an exact video is ready for human review/release, identify defects with timestamps, and make fixes durable without loading unrelated project history.
 
@@ -11,3 +11,5 @@
 7. Report PASS, FAIL, HOLD or reviewed NA distinctly, separate actual mechanical evidence from human judgement, and carry the exact approval gate. Verify each destination separately only if the owner authorized publication.
 
 No model access or agent framework is required. This skill can be read by one human or one AI operator. The public repository contains synthetic fixtures, generic instructions and anonymized actual-media validation notes; no raw user media.
+
+For optional local detector triage, choose only the relevant specialized [scene/pacing](skill/icm-scene-pacing-qa/SKILL.md), [board/caption](skill/icm-board-caption-qa/SKILL.md), or [narration](skill/icm-narration-qa/SKILL.md) skill. Retain their candidates inside the private Measure→Review→Repair→Regression flow.

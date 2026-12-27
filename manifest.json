@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "scope": "public generic QA skill, anonymized real-media notes, no real user project assets",
   "files": {
     ".gitignore": {
@@ -15,12 +15,12 @@
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "1ae65a583d5e8b1225f86f67acdbbdf915bedae79ce54a0529c3b208e65bff27",
-      "bytes": 5230
+      "sha256": "2f9bfbffa294f22dfaf2a93b33b9a76e4f70e8d8e780640151120fbac82355a6",
+      "bytes": 6407
     },
     "START-HERE.md": {
-      "sha256": "d23cfe45eecf65e8a1536ecf4fa87d42730a353f54e0d42ede3aef1c430ab29c",
-      "bytes": 1902
+      "sha256": "49bc43624ae05e6071b3f1616bd2c9bf768ef61654afaab551d5b3eedfd1f8c5",
+      "bytes": 2225
     },
     "context/CONTEXT.md": {
       "sha256": "3d6f9da0ad15a41b5909d05ae9054e52f85aaf2973f6373b293ba562c698afbf",
@@ -143,12 +143,36 @@
       "bytes": 2986
     },
     "CHANGELOG.md": {
-      "sha256": "41766b762c9f29aa8283d00fd225682aeb2d7c04cbaf2c563c91c224387659e2",
-      "bytes": 521
+      "sha256": "9afe69715c5c5f02386d3822c55bef8bca88e7e72f5a4957d26e2150e7a27197",
+      "bytes": 866
     },
     "skill/icm-video-qa/references/tool-evaluation.md": {
-      "sha256": "ba48a41e977f3f5238f089f25b93ff71a7d27519c5cc67e6bb79927dcfc28158",
-      "bytes": 2314
+      "sha256": "4d968555653e61186f7d8ff7d4a13b64c24af836a100980c480050f954c24f3a",
+      "bytes": 2634
+    },
+    "scripts/detectors.py": {
+      "sha256": "7c5779bebdb4fabb621262179fbb50aae5caacfaed29d6f1222981c0bd96a779",
+      "bytes": 11710
+    },
+    "tests/test_detectors.py": {
+      "sha256": "9d5d66578230a3875f9a83ed92081f25674c460629c633cbcd6015f5df492714",
+      "bytes": 3119
+    },
+    "skill/icm-scene-pacing-qa/SKILL.md": {
+      "sha256": "c3527cfec2dd0e4ffe9c823ba49a45dde4b9132d6230edfd1fa88d574d0c28d1",
+      "bytes": 1167
+    },
+    "skill/icm-board-caption-qa/SKILL.md": {
+      "sha256": "6bbe55a0807e345392c7bc55d1dba2a46afad184de71a6f2e72a6a4ec1a91bc0",
+      "bytes": 1206
+    },
+    "skill/icm-narration-qa/SKILL.md": {
+      "sha256": "c112e8e3274c0f385eeb2962e875a329ad27b2f3e6e6a6aab5db299ebb6a3c25",
+      "bytes": 1299
+    },
+    "evidence/detector-pilot-notes.md": {
+      "sha256": "381236a45ec26b4e6f2a8395d1c3b21c882a4aafe68873bb6507e1d9b198c561",
+      "bytes": 4641
     }
   }
 }

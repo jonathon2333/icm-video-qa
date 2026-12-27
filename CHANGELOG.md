@@ -1,4 +1,8 @@
 # Changelog
+## 1.2.0 — optional detector pilot
+- Local scene/freeze, Tesseract OCR and offline faster-whisper diagnostics, paired with three specialized ICM skills.
+- Actual-media and synthetic-fixture evidence, explicit unqualified PySceneDetect HOLD and quality roadmap.
+- No automatic edit, publishing, tracking/occlusion or recognition certification.
 ## 1.1.0 — 2026-12-26 — real-media pilot
 - Add paired actual-media regression workflow and private cue/evidence requirements.
 - Add local quiet-span analysis CLI, intentionally not a defect grader, and five parser/threshold tests.
