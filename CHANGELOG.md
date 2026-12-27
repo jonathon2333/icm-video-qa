@@ -1,4 +1,7 @@
 # Changelog
+## 1.6.2 — 2026-12-27 — private review candidate
+- Add mandatory lane-specific basic-tool preflight and HOLD behavior directly to the skill and connected-component guide.
+- Distinguish conditional recommendations, manual/FFmpeg fallback and outcome-based lean adoption; no automatic installation, new runtime dependency or code/matrix change.
 ## 1.6.1 — 2026-12-27 — private review candidate
 - Incorporate the 2027 hook research and seven approaches into the Video QA package.
 - Add independent source/export-hash-bound editorial evidence check, actual video duration inspection, standalone manual plan and optional Content Repurposing Tool receipt compatibility.

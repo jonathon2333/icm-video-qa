@@ -6,6 +6,48 @@ description: Review rendered video, animations, explainer graphics, monitor and 
 
 Resolve the exact delivered artifact and latest owner-approved brief before testing. Begin at [START-HERE](../../START-HERE.md). If the complete repository is not present, HOLD tests that depend on unavailable files; do not pretend the skill alone includes the matrix/runner.
 
+## Mandatory connected-component guardrail
+
+Before any QA run, open [Connected Components](../../docs/CONNECTIONS.md) and
+declare the lane. **Basic tools are required, recommended tools are conditional.**
+Never report a check ran simply because a dependency is documented.
+
+- **Matrix-only:** Require Python 3.10+ and the exact complete matrix/runner.
+  Run the Python version check and matrix selftest; only synthetic decision
+  routing is in scope. FFmpeg or a media model is not required for this lane.
+- **Actual video QA:** Require Python 3.10+, working FFmpeg and ffprobe, authorized
+  access to the exact original and intended export, and a private output
+  location. Record successful preflight versions, exact hashes and the actual
+  media probe/decode receipt before proceeding to measured review. Use
+  `python -c "import sys; assert sys.version_info >= (3, 10); print(sys.version)"`,
+  `ffmpeg -version`, and `ffprobe -version`; a known version string or installed
+  executable alone is not a successful decode. When checking only hook evidence
+  the standalone diagnostic needs Python and ffprobe, but full video QA still
+  requires FFmpeg. Do not imply full video QA from a narrow check.
+- **Hard gate:** If a needed basic tool fails or authorized source evidence
+  is missing, HOLD that affected lane, name the missing component, and continue
+  only independent checks that can genuinely run. Do not downgrade to a
+  fabricated PASS, substitute an unqualified tool, silently skip a required
+  check, or request/perform publication. Human review and actual artifact
+  evidence remain mandatory for release readiness.
+- **Recommendations, not mandatory installs:** Recommend Pillow + NumPy when
+  specific visual tracking/ROI/phone-envelope measurements justify them;
+  Tesseract when actual text/caption verification benefits; faster-whisper
+  with a qualified local model for word/clip timing only if it beats manual
+  review on relevant samples; PySceneDetect only if the qualified FFmpeg
+  scene-boundary approach is inadequate. Optional editor JSON receipts are
+  useful when available, never required. OpenCV, VMAF and SyncNet remain
+  research-only. An absent optional component does not block an unrelated
+  run. A selected optional detector cannot report results unless it is
+  present, qualified and actually run; otherwise use the documented manual
+  or baseline fallback or HOLD the affected check.
+- **Lean adoption rule:** Identify a demonstrated outcome gap first; compare
+  on matched authorized known-good/bad clips against the simplest existing
+  approach for quality, time, reliability, and maintenance/resource cost.
+  Recommend adding a dependency only after a material benefit is supported;
+  no auto-install, blanket requirement, paid service, or version promotion.
+  Record the decision and fallback in the run feedback.
+
 1. **Intake:** hash source and rendered export, pin approved copy/cue map, profile, rights and exact version. Keep originals private and immutable. Distinguish requested visual review from final narrated/postable master.
 2. **Plan:** select applicable controls, especially all critical checks. Read only needed matrix domains and relevant references. Use configured thresholds for the actual target; defaults are examples. Do not load or score all 1,000 synthetic cases as if they were real footage checks.
 3. **Measure:** run the bounded mechanical probe on the actual export. Decode every required stream, inspect frame timestamps, audio presence and deliverable parameters. For exact missing or conflicting evidence, HOLD. A probe cannot prove mouth sync, correct factual text, human acceptance, rights or physical tracking.

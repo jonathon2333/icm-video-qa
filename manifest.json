@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "scope": "private generic candidate awaiting explicit approval; no private media, identities or production deployment",
-  "parent_commit": "d4d3429d5f8e470dc8bd44c7461c1ba20ed750c1",
+  "version": "1.6.2",
+  "scope": "private documentation-only candidate awaiting explicit approval; no dependencies installed or production change",
+  "parent_commit": "19df086143fe1c813c0802ee20f9ce6c33909ea4",
   "files": {
     ".gitignore": {
       "sha256": "a2d7ce984739e9f1955227846550ea75f7820a0b3ed417b376ac0cc0ca795076",
@@ -12,28 +12,28 @@
       "bytes": 422
     },
     "CHANGELOG.md": {
-      "sha256": "ac71eadc74d38256e87c9b83eb9550ba8efe5f669d1d5963d31f7640de068743",
-      "bytes": 3133
+      "sha256": "b1bf58958c0dd153efd577ab16e32101ad5bf2c55175d487d5d70b0840c1f293",
+      "bytes": 3480
     },
     "LICENSE": {
       "sha256": "175f886659404cf8f15bec647096b6329ee733cc416b115b68f4563df5ca4860",
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "0a17549889f003c16553b17b894a86054fdd8d10d157651409ae51d6753d86db",
-      "bytes": 10161
+      "sha256": "04f0dfac77bde8a92cfaad6234ad41315c321117e33f3da53c31aa9a55696e8b",
+      "bytes": 10362
     },
     "START-HERE.md": {
-      "sha256": "5fb1971582d55f86ecd759977c436228feb4825a4294c152cfe8a819c3b39f71",
-      "bytes": 3412
+      "sha256": "a6684c6965d1a526b0ba5317b5ad61b7604ed9d3c27019f9cb49dca4f1e2b520",
+      "bytes": 3600
     },
     "context/CONTEXT.md": {
       "sha256": "3d6f9da0ad15a41b5909d05ae9054e52f85aaf2973f6373b293ba562c698afbf",
       "bytes": 1405
     },
     "docs/CONNECTIONS.md": {
-      "sha256": "7a3c93f04df0d949614f547d21a087b1823d5b9753cb74a9c5222b9ae5a90042",
-      "bytes": 5059
+      "sha256": "a861a28f3d548aa2d9015e77defce9e0dd83f96ab4a562ae5efdd26f21cb2b86",
+      "bytes": 7379
     },
     "docs/HOOKS-2027.md": {
       "sha256": "9aee2d8f36947d6bc50e1ba1428d15b5ba48e9c455a2974cc57d4506b12b9501",
@@ -42,6 +42,14 @@
     "evidence/audio-tail-benchmark.md": {
       "sha256": "6844f6cbb6fd6d7fdf64ae82935708630b4e7d5fb6d2ff0931db2c641fe7c965",
       "bytes": 3044
+    },
+    "evidence/connection-guardrail-notes.md": {
+      "sha256": "d477826059e8e8c2139946a0c50c19884a4bda8fb7b8c355efc84ccea6ed7ba5",
+      "bytes": 1335
+    },
+    "evidence/connection-guardrail-tests.txt": {
+      "sha256": "e3cc3f726fa3bbdcc7b5920247916100ed5c6e8452fcc21306982ea48a6593ef",
+      "bytes": 207
     },
     "evidence/detector-pilot-notes.md": {
       "sha256": "381236a45ec26b4e6f2a8395d1c3b21c882a4aafe68873bb6507e1d9b198c561",
@@ -220,8 +228,8 @@
       "bytes": 1752
     },
     "skill/icm-video-qa/SKILL.md": {
-      "sha256": "5b38bcb84b4c23547abc6566d13ee7eb37f4fece9eb15083ddaed046aefd75aa",
-      "bytes": 4279
+      "sha256": "4c2ffb1b9dd9bd3d5afb35dcbf34a72932a1b96fd8d015fd9d57a9dbe7b08d50",
+      "bytes": 7138
     },
     "skill/icm-video-qa/references/audio-access-delivery.md": {
       "sha256": "3faca2cf9fce5fd696c3e9e401349636babcaf5dd08714cc39343982585833b9",
@@ -248,8 +256,8 @@
       "bytes": 2046
     },
     "stages/01-intake/CONTEXT.md": {
-      "sha256": "66e3e1632dc100aa9a0addb3f6c1168c9aeaa091827a89424ed25abc8ed123d8",
-      "bytes": 580
+      "sha256": "c5cb68898f3801f08d7b7eff4989a4cb508cb9fb32120319fb04a72ee61b5a83",
+      "bytes": 912
     },
     "stages/02-plan/CONTEXT.md": {
       "sha256": "0182755139fa6613868557eb19624dd5d32a982aa4ebc7793c7099e8a1d70e54",

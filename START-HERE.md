@@ -1,8 +1,8 @@
-# START HERE — version 1.6.1 private candidate
+# START HERE — version 1.6.2 private candidate
 
 **Purpose:** independently decide whether an exact video is ready for human review/release, identify defects with timestamps, and make fixes durable without loading unrelated project history.
 
-1. Read `context/CONTEXT.md` and `skill/icm-video-qa/SKILL.md`.
+1. Read `context/CONTEXT.md`, `skill/icm-video-qa/SKILL.md` and the mandatory [Connected Components preflight](docs/CONNECTIONS.md). Select the matching lane and verify basic tools before any QA. Recommended tools are conditional; do not auto-install.
 2. Create a private, separate run directory. Pin approved creative brief, exact source and target artifact SHA-256, intended destination, copy ledger, script/cues, delivery profile, rights and owner. Do not add originals, reviewer data or customer information to this repository.
 3. Follow `stages/01-intake/CONTEXT.md` through `07-release/CONTEXT.md` in order. Each stage has a single job and explicit handoff. Stop on HOLD rather than manufacture evidence.
 4. Use the relevant controls from `matrix/controls.psv`; the matrix's 1,000 cases are regression scenarios, not a mandate to review 1,000 rows per render. The 200 applicable control verdicts are the release ledger.

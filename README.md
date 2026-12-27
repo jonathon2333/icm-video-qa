@@ -1,6 +1,6 @@
 # ICM Video QA — 1,000-case quality matrix
 
-**Connection requirements:** [Connected components, setup and verification](docs/CONNECTIONS.md).
+**Mandatory preflight:** [Required and recommended connected components](docs/CONNECTIONS.md). Python is required for the matrix; full actual-video QA also requires working FFmpeg/ffprobe and authorized exact media. Optional tools are recommended only for an evidenced quality/time/reliability gap.
 
 A reusable, local-first quality-assurance skill for authored and AI-assisted video, motion graphics, animated presenters, screen replacements, captions, training videos, reels, and deliverables. The goal is **evidence before acceptance**, not a high score that hides a critical defect.
 

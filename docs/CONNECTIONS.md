@@ -1,6 +1,46 @@
-# Connected components — ICM Video QA v1.6.1 private candidate
+# Connected components — ICM Video QA v1.6.2 private candidate
 
 This is a local-first evidence evaluator, not an editor or a video-generation/publishing integration. Start with START-HERE.md and the suitable stage skill. The mechanical probe, detector diagnostics, synthetic matrices and human release checks are distinct.
+
+## Required vs recommended preflight
+
+| Lane | Required before executing | If unavailable |
+| --- | --- | --- |
+| Synthetic matrix only | Python 3.10+, complete exact matrix/runner | HOLD execution; do not claim a synthetic test result |
+| Full actual-video QA | Python 3.10+, runnable FFmpeg and ffprobe, exact authorized source/export, private run folder and actual-media probe | HOLD affected measurements and full readiness; independently review other supported evidence only |
+| Opening-hook diagnostic only | Python 3.10+, runnable ffprobe, exact authorized source/export and human review | HOLD hook evidence; this narrower diagnostic cannot establish full readiness |
+
+Run on the actual QA computer, not merely a prior install receipt:
+
+```sh
+python -c "import sys; assert sys.version_info >= (3, 10); print(sys.version)"
+ffmpeg -version
+ffprobe -version
+```
+
+For a matrix-only lane, just the Python check and matrix selftest are required.
+For full-video QA, successful version calls are the first gate; next run the
+existing probe, verify actual file access/hashes/decode and preserve the
+receipt. For all release decisions, human content, rights and approval evidence
+must still be present. Missing basic components mean HOLD for their lane.
+
+### Recommended only when the outcome justifies it
+
+- Visual continuity/ROI/phone-envelope checks: Pillow + NumPy, only qualified
+  versions and actual anchor/measurement evidence.
+- Board/caption text checks: Tesseract, with a human review of visible pixels.
+- Accurate spoken cut timing: faster-whisper and hash-pinned offline model,
+  only after a representative comparison demonstrates benefit vs manual cue
+  review; no model download or auto-install.
+- Scene cuts: existing FFmpeg first; PySceneDetect is a candidate only after
+  a gap and comparative benefit are established and the adapter qualified.
+- Matching editor receipts: optional; stand-alone human review works without them.
+- OpenCV, VMAF and SyncNet: research-only, not baseline requirements.
+
+Record the known gap, baseline, outcome comparison, setup cost and chosen
+fallback. If an optional tool is missing, the unrelated checks continue.
+If the selected check requires that tool, either use the documented qualified
+fallback or mark the check HOLD. Never inflate complexity to increase counts.
 
 | Component | Required for | Setup and safe verification | Missing / fallback |
 | --- | --- | --- | --- |
