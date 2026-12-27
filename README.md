@@ -1,5 +1,7 @@
 # ICM Video QA — 1,000-case quality matrix
 
+**Connection requirements:** [Connected components, setup and verification](docs/CONNECTIONS.md).
+
 A reusable, local-first quality-assurance skill for authored and AI-assisted video, motion graphics, animated presenters, screen replacements, captions, training videos, reels, and deliverables. The goal is **evidence before acceptance**, not a high score that hides a critical defect.
 
 ## What's included

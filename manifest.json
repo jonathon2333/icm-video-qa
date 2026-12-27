@@ -15,8 +15,8 @@
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "cb94402d6821b3b9ac5a77f6551ab3605126c842e724abe5e70f7d8bf2c984b0",
-      "bytes": 7898
+      "sha256": "cbdfdc58e2ca279dfc3a846ce65cb4ba6afae03574f8eb7aa474d86ee716cc64",
+      "bytes": 7997
     },
     "START-HERE.md": {
       "sha256": "e3e6ea5a084c0842eb285ce4ab6f926bd4dd5832b660fac45a5376ea84ce5a10",
@@ -217,6 +217,10 @@
     "examples/independent-demo-walk.md": {
       "sha256": "c995d708e07b01dab4672cdf65375ae3cbc2f3b35690c68e3f4d51292e373491",
       "bytes": 3820
+    },
+    "docs/CONNECTIONS.md": {
+      "sha256": "a318c41bc407d6c3bfda0fec4fa9ca36577c80971053f1d824f45f9c787a1584",
+      "bytes": 4433
     }
   }
 }
