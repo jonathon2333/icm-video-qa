@@ -18,6 +18,51 @@ def parse_float(v):
     try:
         a=float(v);return a if math.isfinite(a) else None
     except (TypeError,ValueError):return None
+def display_geometry(stream):
+    """Return oriented pixel dimensions and display aspect for an orthogonal display matrix.
+
+    Non-right-angle, scaled, skewed or ambiguous transforms are not a reliable
+    delivery geometry measurement. No content-uprightness or platform playback claim.
+    """
+    w,h=stream.get('width'),stream.get('height')
+    if type(w) is not int or type(h) is not int or min(w,h)<=0:
+        return None,'invalid coded dimensions'
+    matrices=[d for d in stream.get('side_data_list',[]) if d.get('side_data_type')=='Display Matrix']
+    tag=stream.get('tags',{}).get('rotate')
+    angle=0
+    if matrices:
+        if len(matrices)!=1:return None,'multiple display matrices'
+        d=matrices[0]
+        a=parse_float(d.get('rotation'))
+        if a is None or abs(a/90-round(a/90))>1e-8:return None,'rotation is not a measured right angle'
+        angle=int(round(a/90))*90%360
+        if tag is not None:
+            t=parse_float(tag)
+            if t is None or abs((t-a+180)%360-180)>1e-8:return None,'conflicting rotation tag and display matrix'
+        try:
+            rows=[[int(n) for n in row.split(':',1)[1].split()] for row in d['displaymatrix'].strip().splitlines()]
+            if len(rows)!=3 or any(len(row)!=3 for row in rows):raise ValueError
+            # FFmpeg display matrix fixed-point layout. Accept only exact unit
+            # orthogonal pure rotation; reject reflection, scale and perspective.
+            expected={0:(65536,0,0,65536),90:(0,-65536,65536,0),180:(-65536,0,0,-65536),270:(0,65536,-65536,0)}
+            if (rows[0][0],rows[0][1],rows[1][0],rows[1][1])!=expected[angle] or rows[0][2]!=0 or rows[1][2]!=0 or rows[2]!=[0,0,1073741824]:
+                return None,'display matrix is not an exact unit rotation'
+        except (KeyError,IndexError,TypeError,ValueError):
+            return None,'display matrix entries unavailable'
+    elif tag is not None:
+        t=parse_float(tag)
+        if t is None or t%360!=0:return None,'rotation tag without verified display matrix'
+    if angle in (90,270):ow,oh=h,w
+    else:ow,oh=w,h
+    try:
+        sar=Fraction((stream.get('sample_aspect_ratio') or '1:1').replace(':','/'))
+        if sar<=0:raise ValueError
+        aspect=Fraction(w,h)*sar
+        if angle in (90,270):aspect=1/aspect
+    except (ValueError,ZeroDivisionError,AttributeError):
+        aspect=None
+    return {'coded_width':w,'coded_height':h,'display_width':ow,'display_height':oh,'rotation_degrees':angle,'display_aspect':str(aspect) if aspect is not None else None},None
+
 def ranges(profile,key):
     ri=profile.get(key,[])
     if not isinstance(ri,list):raise ValueError(key)
@@ -47,16 +92,23 @@ def analyze(artifact,profile,output,timeout=300):
     if 'container' in profile:emit('container_matches',profile['container'] in meta.get('format',{}).get('format_name','').split(','),'container format aliases')
     if len(vs)==1:
         s=vs[0]
-        for key,field in [('width','width'),('height','height'),('video_codec','codec_name'),('pixel_format','pix_fmt')]:
-            if key in profile:emit({'width':'width_matches','height':'height_matches','video_codec':'video_codec_matches','pixel_format':'pixel_format_matches'}[key],s.get(field)==profile[key],field+' from stream metadata')
+        geometry,geometry_hold=display_geometry(s)
+        diagnostics['display_geometry']=geometry
+        if geometry_hold:diagnostics['display_geometry_hold']=geometry_hold
+        for key in ('width','height'):
+            if key in profile:
+                if geometry:emit(key+'_matches',geometry['display_'+key]==profile[key],'oriented decoded pixel '+key+' from orthogonal display matrix and stream dimensions')
+                else:absent(key+'_matches',geometry_hold)
+        for key,field in [('video_codec','codec_name'),('pixel_format','pix_fmt')]:
+            if key in profile:emit(key+'_matches',s.get(field)==profile[key],field+' from stream metadata')
         if 'fps' in profile:
             try:emit('frame_rate_matches',Fraction(s['avg_frame_rate'])==Fraction(str(profile['fps'])),'exact rational reported average rate; timestamp checks separate')
             except (KeyError,ZeroDivisionError,ValueError):absent('frame_rate_matches','rate unavailable')
         if 'display_aspect' in profile:
             try:
-                sar=Fraction((s.get('sample_aspect_ratio') or '1:1').replace(':','/'));actual=Fraction(s['width'],s['height'])*sar
-                emit('aspect_ratio_matches',actual==Fraction(str(profile['display_aspect']).replace(':','/')),'coded dimensions times sample aspect ratio')
-            except (ZeroDivisionError,KeyError,ValueError):absent('aspect_ratio_matches','invalid pixel aspect')
+                if not geometry or geometry['display_aspect'] is None:absent('aspect_ratio_matches',geometry_hold or 'invalid pixel aspect')
+                else:emit('aspect_ratio_matches',Fraction(geometry['display_aspect'])==Fraction(str(profile['display_aspect']).replace(':','/')),'oriented dimensions and sample aspect ratio')
+            except (ZeroDivisionError,KeyError,ValueError):absent('aspect_ratio_matches','invalid expected display aspect')
         if 'color_metadata' in profile:
             emit('color_metadata_matches',all(s.get(k)==v for k,v in profile['color_metadata'].items()),'configured color tag equality only; visual color conversion separate')
         frames=jsonprobe(p,['-select_streams','v:0','-show_frames','-show_entries','frame=best_effort_timestamp_time'],timeout).get('frames',[])

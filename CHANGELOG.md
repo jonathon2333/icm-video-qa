@@ -1,4 +1,8 @@
 # Changelog
+## 1.6.3 — 2026-12-28 — private review candidate
+- Prevent false landscape/portrait geometry passes when the stream has an exact right-angle display matrix. Report coded and oriented pixel geometry; invert sample-aspect-adjusted display ratio for quarter turns.
+- Hold ambiguous, nonorthogonal, scaled, reflected or unsupported transforms instead of claiming matching geometry. No rotation repair, new dependencies, creative orientation or platform playback claim.
+- Eight regression checks including a real encoded synthetic 90° display-matrix fixture; matrix decisions unchanged.
 ## 1.6.2 — 2026-12-27 — private review candidate
 - Add mandatory lane-specific basic-tool preflight and HOLD behavior directly to the skill and connected-component guide.
 - Distinguish conditional recommendations, manual/FFmpeg fallback and outcome-based lean adoption; no automatic installation, new runtime dependency or code/matrix change.

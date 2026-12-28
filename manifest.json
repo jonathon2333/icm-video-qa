@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "scope": "private documentation-only candidate awaiting explicit approval; no dependencies installed or production change",
-  "parent_commit": "19df086143fe1c813c0802ee20f9ce6c33909ea4",
+  "version": "1.6.3",
+  "scope": "private review candidate; exact display geometry only; no public or installed release",
+  "parent_commit": "d5beff4540486e6bd573dd936a136a1f3a7a745c",
   "files": {
     ".gitignore": {
       "sha256": "a2d7ce984739e9f1955227846550ea75f7820a0b3ed417b376ac0cc0ca795076",
@@ -12,16 +12,16 @@
       "bytes": 422
     },
     "CHANGELOG.md": {
-      "sha256": "b1bf58958c0dd153efd577ab16e32101ad5bf2c55175d487d5d70b0840c1f293",
-      "bytes": 3480
+      "sha256": "a60fd3340a09050012d1d7aee21764831c33c43e6c42c873a2ba67a31a3481d3",
+      "bytes": 4067
     },
     "LICENSE": {
       "sha256": "175f886659404cf8f15bec647096b6329ee733cc416b115b68f4563df5ca4860",
       "bytes": 1073
     },
     "README.md": {
-      "sha256": "04f0dfac77bde8a92cfaad6234ad41315c321117e33f3da53c31aa9a55696e8b",
-      "bytes": 10362
+      "sha256": "608e332000beb2c4f80b24a75d23eca85d2b5e40389eff97f4c371474c439193",
+      "bytes": 10706
     },
     "START-HERE.md": {
       "sha256": "a6684c6965d1a526b0ba5317b5ad61b7604ed9d3c27019f9cb49dca4f1e2b520",
@@ -54,6 +54,10 @@
     "evidence/detector-pilot-notes.md": {
       "sha256": "381236a45ec26b4e6f2a8395d1c3b21c882a4aafe68873bb6507e1d9b198c561",
       "bytes": 4641
+    },
+    "evidence/display-geometry-benchmark.md": {
+      "sha256": "d376e6aa00d66e5c7c0e97e70b623c556b6f463e3cdc6596d4abe0641584ecd7",
+      "bytes": 1708
     },
     "evidence/freeze-hold-benchmark-results.json": {
       "sha256": "cd0a87a682f2092d319d7f69038e53ea7592d5e565a07b5756b682c5283a4360",
@@ -196,8 +200,8 @@
       "bytes": 3446
     },
     "scripts/probe_media.py": {
-      "sha256": "65b7cccd0c241168101c78f0ab8a6679d6701f52f9fd899d790672158ec6f4cc",
-      "bytes": 12353
+      "sha256": "553c41af0a36e6329069693a9c43b882df281d499b8f2bdc5e8f6462ba325684",
+      "bytes": 15293
     },
     "scripts/qa_matrix.py": {
       "sha256": "c1ca1a6c7b6185e430275e63e89bb0e31961ca6e525604f229e4468eaabf6272",
@@ -290,6 +294,10 @@
     "tests/test_detectors.py": {
       "sha256": "9d5d66578230a3875f9a83ed92081f25674c460629c633cbcd6015f5df492714",
       "bytes": 3119
+    },
+    "tests/test_display_geometry.py": {
+      "sha256": "dd4e8da944ac95229899bccfa8f72d767aa4f7932cb3a3f54596c43b74d9f61a",
+      "bytes": 3045
     },
     "tests/test_freeze_review.py": {
       "sha256": "6188491ef28494d4bcbf2fb74939737495e3d8e8e0026a4699c25c4f8688637e",
