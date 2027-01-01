@@ -1,0 +1,12 @@
+{
+  "schema":"narrated-delivery-plan/1",
+  "source_sha256":"replace-with-exact-source-hash",
+  "export_sha256":"replace-with-exact-export-hash",
+  "source_approved":false,
+  "destination":{"name":"fictional demo","source_reference":"","checked_at":"","reviewer":"","orientation":"landscape","aspect":"16:9","container":"mp4","video_codec":"h264","audio_codec":"aac","max_duration_exclusive_s":75,"max_bytes_exclusive":50000000},
+  "timing":{"onset_tolerance_s":0.15,"cues":[{"id":"fictional-step","spoken_onset_bounds_s":[0.48,0.52],"visual_onset_bounds_s":[0.5,0.53],"source_kind":"offline-asr-candidate","reviewer_confirmed":false}]},
+  "motion_spans":[{"span_s":[0,2],"review_mode":"unreviewed","complete":false,"checks":{"natural_speed":"HOLD","stable_identity":"HOLD","contact_and_weight":"HOLD","action_matches_cue":"HOLD"}}],
+  "audio":{"active_windows_s":[[0.2,0.7],[1.2,1.7]],"max_rms_spread_db":4,"human_listening_confirmed":false,"review_mode":"unreviewed"},
+  "creative":{"review_mode":"unreviewed","complete":false,"reviewer":"","score":0},
+  "mandatory_ledger_status":"HOLD"
+}
